@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-11-29T16:31:51.581576+00:00",
-  "changed_public_sources": 2,
+  "checked_at": "2026-11-30T20:33:41.344148+00:00",
+  "changed_public_sources": 1,
   "status": "PARTIAL_ERROR",
   "errors": [
     {
@@ -25,6 +25,11 @@
     },
     {
       "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/comisiones-servicio-publico-empleo.html",
+      "role": "commission.page",
+      "error": "256 MB evidence cap reached; capture stopped without paid storage"
+    },
+    {
+      "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/comisiones-servicio.html",
       "role": "commission.page",
       "error": "256 MB evidence cap reached; capture stopped without paid storage"
     },
@@ -54,6 +59,11 @@
       "error": "256 MB evidence cap reached; capture stopped without paid storage"
     },
     {
+      "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-industria-comercio-empleo.html",
+      "role": "commission.page",
+      "error": "256 MB evidence cap reached; capture stopped without paid storage"
+    },
+    {
       "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-medio-ambiente-vivienda.html",
       "role": "commission.page",
       "error": "256 MB evidence cap reached; capture stopped without paid storage"
@@ -65,6 +75,11 @@
     },
     {
       "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-presidencia.html",
+      "role": "commission.page",
+      "error": "256 MB evidence cap reached; capture stopped without paid storage"
+    },
+    {
+      "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-sanidad.html",
       "role": "commission.page",
       "error": "256 MB evidence cap reached; capture stopped without paid storage"
     },
@@ -175,6 +190,16 @@
     },
     {
       "url": "https://empleopublico.jcyl.es/web/jcyl/EmpleoPublico/es/Plantilla100Detalle/1277227614255/Convocatoria/1285519739316/Empleo",
+      "role": "selection.page",
+      "error": "256 MB evidence cap reached; capture stopped without paid storage"
+    },
+    {
+      "url": "https://empleopublico.jcyl.es/web/jcyl/EmpleoPublico/es/Plantilla100Detalle/1277227614255/Convocatoria/1285661523292/Empleo",
+      "role": "selection.page",
+      "error": "256 MB evidence cap reached; capture stopped without paid storage"
+    },
+    {
+      "url": "https://empleopublico.jcyl.es/web/jcyl/EmpleoPublico/es/Plantilla100Detalle/1284572429695/Convocatoria/1285664972128/Empleo",
       "role": "selection.page",
       "error": "256 MB evidence cap reached; capture stopped without paid storage"
     },
