@@ -118,12 +118,21 @@ class Watch:
         if role=='statistics.export' and not isinstance(json.loads(raw),list):raise ValueError('Invalid statistical export')
         digest=hashlib.sha256(raw).hexdigest();previous=self.catalog['sources'].get(url,{})
         if role=='bocyl.notice.pdf':
-            text=self.extract_pdf_text(raw);text_raw=text.encode('utf-8');text_sha=hashlib.sha256(text_raw).hexdigest()
-            text_file='texts/'+digest+'.txt';target=self.root/text_file;target.parent.mkdir(parents=True,exist_ok=True)
-            if target.exists() and hashlib.sha256(target.read_bytes()).hexdigest()!=text_sha:raise ValueError('Existing BOCYL text has a conflicting hash')
-            if not target.exists():target.write_bytes(text_raw)
-            row={'url':url,'sha256':digest,'text_sha256':text_sha,'text_file':text_file,'text_size_bytes':len(text_raw)}
             key=(url,digest);old_row=self.text_records.get(key)
+            same_hash_rows=[item for item in self.text_index['records'] if item.get('sha256')==digest]
+            known=old_row or (same_hash_rows[0] if same_hash_rows else None)
+            if known:
+                text_file='texts/'+digest+'.txt'
+                if known.get('text_file')!=text_file or any(item.get('text_file')!=text_file or item.get('text_sha256')!=known.get('text_sha256') for item in same_hash_rows):raise ValueError('Conflicting verified BOCYL text index for the same PDF hash')
+                target=self.root/text_file
+                if not target.is_file():raise ValueError('Verified BOCYL text is missing for an already indexed PDF hash')
+                text_raw=target.read_bytes();text_sha=hashlib.sha256(text_raw).hexdigest()
+                if text_sha!=known.get('text_sha256') or (known.get('text_size_bytes') is not None and len(text_raw)!=known['text_size_bytes']):raise ValueError('Verified BOCYL text changed after indexing')
+            else:
+                text=self.extract_pdf_text(raw);text_raw=text.encode('utf-8');text_sha=hashlib.sha256(text_raw).hexdigest();text_file='texts/'+digest+'.txt';target=self.root/text_file;target.parent.mkdir(parents=True,exist_ok=True)
+                if target.exists() and hashlib.sha256(target.read_bytes()).hexdigest()!=text_sha:raise ValueError('Existing unindexed BOCYL text has a conflicting hash')
+                if not target.exists():target.write_bytes(text_raw)
+            row={'url':url,'sha256':digest,'text_sha256':text_sha,'text_file':text_file,'text_size_bytes':len(text_raw)}
             if old_row and (old_row.get('text_sha256')!=text_sha or old_row.get('text_file')!=text_file):raise ValueError('BOCYL text index conflict')
             if not old_row:self.text_index['records'].append(row);self.text_records[key]=row
             entry={'url':url,'role':role,'sha256':digest,'text_object':text_file,'text_sha256':text_sha,'text_size_bytes':len(text_raw),'original_bytes_verified':True,'captured_at':now(),'size_bytes':len(raw)}
