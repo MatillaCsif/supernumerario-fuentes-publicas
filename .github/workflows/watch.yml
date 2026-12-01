@@ -1,6 +1,7 @@
 name: Fuentes publicas de Supernumerario
 on:
   push:
+    branches: [main]
     paths:
       - 'watch.py'
       - 'sources.json'
@@ -24,6 +25,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
+      - name: Instalar extractor PDF gratuito
+        run: python3 -m pip install --disable-pip-version-check --no-input PyMuPDF==1.28.2
       - name: Capturar fuentes oficiales publicas
         id: capture
         continue-on-error: true
