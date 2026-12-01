@@ -1,25 +1,8 @@
 {
-  "checked_at": "2026-12-01T22:16:50.093060+00:00",
-  "changed_public_sources": 847,
-  "status": "PARTIAL_ERROR",
-  "errors": [
-    {
-      "url": "https://bocyl.jcyl.es/boletines/2026/11/11/pdf/BOCYL-D-11112026-218-14.pdf",
-      "error": "Existing BOCYL text has a conflicting hash"
-    },
-    {
-      "url": "https://bocyl.jcyl.es/boletines/2026/11/11/pdf/BOCYL-D-11112026-218-15.pdf",
-      "error": "Existing BOCYL text has a conflicting hash"
-    },
-    {
-      "url": "https://bocyl.jcyl.es/boletines/2026/11/11/pdf/BOCYL-D-11112026-218-16.pdf",
-      "error": "Existing BOCYL text has a conflicting hash"
-    },
-    {
-      "url": "https://bocyl.jcyl.es/boletines/2026/11/11/pdf/BOCYL-D-11112026-218-17.pdf",
-      "error": "Existing BOCYL text has a conflicting hash"
-    }
-  ],
+  "checked_at": "2026-12-01T22:23:32.313289+00:00",
+  "changed_public_sources": 73,
+  "status": "COMPLETE_WITH_WARNINGS",
+  "errors": [],
   "warnings": [
     {
       "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285681206988/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181908487&portal=JCYL_FuncionPublica%3AEmpleoPublico",
@@ -166,10 +149,10 @@
       "retained_sha256": "51a5a8fdaed148d35f700162550fc1321c19c01f3e2e6cc7cb10d3706d26e098"
     }
   ],
-  "bocyl_capture_cursor": "2026-11-11",
+  "bocyl_capture_cursor": "2026-12-01",
   "public_source_urls": 831,
-  "stored_compressed_bytes": 24474042,
-  "bocyl_binary_objects_removed": 312,
+  "stored_compressed_bytes": 24575325,
+  "bocyl_binary_objects_removed": 0,
   "capture_is_not_legal_validation": true,
   "paid_services_used": false
 }
