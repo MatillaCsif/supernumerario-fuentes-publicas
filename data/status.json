@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-09T22:46:13.676062+00:00",
-  "changed_public_sources": 59,
+  "checked_at": "2026-12-11T00:40:06.941632+00:00",
+  "changed_public_sources": 71,
   "status": "COMPLETE_WITH_WARNINGS",
   "errors": [],
   "warnings": [
@@ -149,9 +149,9 @@
       "retained_sha256": "51a5a8fdaed148d35f700162550fc1321c19c01f3e2e6cc7cb10d3706d26e098"
     }
   ],
-  "bocyl_capture_cursor": "2026-12-09",
-  "public_source_urls": 928,
-  "stored_compressed_bytes": 28146316,
+  "bocyl_capture_cursor": "2026-12-10",
+  "public_source_urls": 948,
+  "stored_compressed_bytes": 28635187,
   "bocyl_binary_objects_removed": 0,
   "capture_is_not_legal_validation": true,
   "paid_services_used": false
