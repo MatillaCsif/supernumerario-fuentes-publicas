@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-12T00:51:35.190380+00:00",
-  "changed_public_sources": 69,
+  "checked_at": "2026-12-12T23:23:51.286803+00:00",
+  "changed_public_sources": 54,
   "status": "COMPLETE_WITH_WARNINGS",
   "errors": [],
   "warnings": [
@@ -151,7 +151,7 @@
   ],
   "bocyl_capture_cursor": "2026-12-11",
   "public_source_urls": 981,
-  "stored_compressed_bytes": 29207094,
+  "stored_compressed_bytes": 29397688,
   "bocyl_binary_objects_removed": 0,
   "capture_is_not_legal_validation": true,
   "paid_services_used": false
