@@ -3846,6 +3846,13 @@
     },
     {
       "url": "https://bocyl.jcyl.es/boletines/2026/12/15/pdf/BOCYL-D-15122026-240-18.pdf",
+      "sha256": "381304e4f7808a83122e9ebde867d7d803e47627fa1208ad8be64e6f8e16a93e",
+      "text_sha256": "175f6be5488897dba372ae90d0c94828ae28cb3ed0e63146073dbf7aa57d7dab",
+      "text_file": "texts/381304e4f7808a83122e9ebde867d7d803e47627fa1208ad8be64e6f8e16a93e.txt",
+      "text_size_bytes": 14726
+    },
+    {
+      "url": "https://bocyl.jcyl.es/boletines/2026/12/15/pdf/BOCYL-D-15122026-240-18.pdf",
       "sha256": "cd6b3f528d5e7eb8872872d2e7a5a0d68287c8be812e18fd64d563f44f0d7b0c",
       "text_sha256": "175f6be5488897dba372ae90d0c94828ae28cb3ed0e63146073dbf7aa57d7dab",
       "text_file": "texts/cd6b3f528d5e7eb8872872d2e7a5a0d68287c8be812e18fd64d563f44f0d7b0c.txt",
@@ -3853,10 +3860,59 @@
     },
     {
       "url": "https://bocyl.jcyl.es/boletines/2026/12/15/pdf/BOCYL-D-15122026-240-3.pdf",
+      "sha256": "4c8e3a5169219bfbe76643ed96a0a88982594c333077d279b858a40b5b5fc38d",
+      "text_sha256": "6265d107460f0e0036eb3579d4d79e2ce3c1094aa0ec68fd877c12427622b38c",
+      "text_file": "texts/4c8e3a5169219bfbe76643ed96a0a88982594c333077d279b858a40b5b5fc38d.txt",
+      "text_size_bytes": 5546
+    },
+    {
+      "url": "https://bocyl.jcyl.es/boletines/2026/12/15/pdf/BOCYL-D-15122026-240-3.pdf",
       "sha256": "7d4770009376dfed3084c17f9356058692e2d099bbe662028cad14d285eac3c6",
       "text_sha256": "6265d107460f0e0036eb3579d4d79e2ce3c1094aa0ec68fd877c12427622b38c",
       "text_file": "texts/7d4770009376dfed3084c17f9356058692e2d099bbe662028cad14d285eac3c6.txt",
       "text_size_bytes": 5546
+    },
+    {
+      "url": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-11.pdf",
+      "sha256": "c3f24835f55a5ac16d7f0453431c8ebdb8baf34a81ea23e2b1b880bf555a883e",
+      "text_sha256": "7630ab259414ea2ecdc614394d03c5b9bb3706437734c011be9e8573f76bc2ab",
+      "text_file": "texts/c3f24835f55a5ac16d7f0453431c8ebdb8baf34a81ea23e2b1b880bf555a883e.txt",
+      "text_size_bytes": 4447
+    },
+    {
+      "url": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-12.pdf",
+      "sha256": "ef41cb27a9d03e5a3013510d48e5dea9cba0526e2de73fa00ad2e03fdd72c720",
+      "text_sha256": "d2ee3cf7f4a1fe6e19557733abd78b1cb4b7db3014b723e7debe3ea3dcf6ceaf",
+      "text_file": "texts/ef41cb27a9d03e5a3013510d48e5dea9cba0526e2de73fa00ad2e03fdd72c720.txt",
+      "text_size_bytes": 4196
+    },
+    {
+      "url": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-13.pdf",
+      "sha256": "2b251ad9460a2d2d6d7f8a606d5243d57fdb846b6d598d737602fa38d4fbb461",
+      "text_sha256": "e5843ce9db3b5144ab63d85d452efbd0838996ce19a4042aa30882cddea2120c",
+      "text_file": "texts/2b251ad9460a2d2d6d7f8a606d5243d57fdb846b6d598d737602fa38d4fbb461.txt",
+      "text_size_bytes": 4200
+    },
+    {
+      "url": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-14.pdf",
+      "sha256": "c52c0a9c36db23edc42df9324750e584d059b8df5bb939349cdb5055576c6b7e",
+      "text_sha256": "a79ddbda1962f02869ef920bc58719dc0fef75f5306630f0cc7c576af464c8c2",
+      "text_file": "texts/c52c0a9c36db23edc42df9324750e584d059b8df5bb939349cdb5055576c6b7e.txt",
+      "text_size_bytes": 5496
+    },
+    {
+      "url": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-7.pdf",
+      "sha256": "509465daa1ce3723a007f354f5ff9ad15cf171f302e999e3702481ec9884a30d",
+      "text_sha256": "8934035a8dcfe0b5cb40275702f74b4c400da11d08d1300615322705bebea864",
+      "text_file": "texts/509465daa1ce3723a007f354f5ff9ad15cf171f302e999e3702481ec9884a30d.txt",
+      "text_size_bytes": 24034
+    },
+    {
+      "url": "https://bocyl.jcyl.es/boletines/2026/12/16/pdf/BOCYL-D-16122026-241-9.pdf",
+      "sha256": "ad7fcb3c42578fd2eb9b847c5c4154b5f56fdf938873e34070d3bbe605fbeab0",
+      "text_sha256": "515f7c8b3b7faf92c1500822d81a1013725106ba570d68a02e235be8a57e2ee8",
+      "text_file": "texts/ad7fcb3c42578fd2eb9b847c5c4154b5f56fdf938873e34070d3bbe605fbeab0.txt",
+      "text_size_bytes": 5178
     }
   ]
 }
