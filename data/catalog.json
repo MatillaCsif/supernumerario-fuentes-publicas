@@ -4,130 +4,130 @@
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/comisiones-consejeria.html": {
       "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/comisiones-consejeria.html",
       "role": "commission.page",
-      "sha256": "edc7cd8090bdaf70c8d8b95a860608504a7d52e93ab2f6e18fe9cfa846ec1cbd",
-      "object": "objects/edc7cd8090bdaf70c8d8b95a860608504a7d52e93ab2f6e18fe9cfa846ec1cbd.gz",
-      "captured_at": "2026-12-16T18:21:47.845866+00:00",
-      "size_bytes": 36631
+      "sha256": "d4bf489bec1a792e3d40f8b5a681de896e3615e5e638441dcc974e1169d0df19",
+      "object": "objects/d4bf489bec1a792e3d40f8b5a681de896e3615e5e638441dcc974e1169d0df19.gz",
+      "captured_at": "2026-12-19T13:33:46.693809+00:00",
+      "size_bytes": 36630
     },
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/comisiones-servicio-consejeria.html": {
       "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/comisiones-servicio-consejeria.html",
       "role": "commission.page",
-      "sha256": "79965e7fe395f8fb307653ea10999488b89bf23b61bbcd1205bf0a1723b28ad9",
-      "object": "objects/79965e7fe395f8fb307653ea10999488b89bf23b61bbcd1205bf0a1723b28ad9.gz",
-      "captured_at": "2026-12-18T14:21:59.790138+00:00",
-      "size_bytes": 74644
+      "sha256": "b1510bef7fd693bf4ce6c74755835374e5829eabfba7454011db61e05abb86a1",
+      "object": "objects/b1510bef7fd693bf4ce6c74755835374e5829eabfba7454011db61e05abb86a1.gz",
+      "captured_at": "2026-12-19T13:33:47.429611+00:00",
+      "size_bytes": 74643
     },
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/comisiones-servicio-gerencia-regional.html": {
       "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/comisiones-servicio-gerencia-regional.html",
       "role": "commission.page",
-      "sha256": "a5d8e904047727d97ed481a2ce6cd836acb9097e33f94135c14f3e1c9a66d636",
-      "object": "objects/a5d8e904047727d97ed481a2ce6cd836acb9097e33f94135c14f3e1c9a66d636.gz",
-      "captured_at": "2026-12-16T18:21:49.227865+00:00",
-      "size_bytes": 49450
+      "sha256": "dc10cf20c1f2880ae78c080db606b894738157e62b2cd2f6db9255d83289cc01",
+      "object": "objects/dc10cf20c1f2880ae78c080db606b894738157e62b2cd2f6db9255d83289cc01.gz",
+      "captured_at": "2026-12-19T13:33:48.071812+00:00",
+      "size_bytes": 49449
     },
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/comisiones-servicio-gerencia-servicios.html": {
       "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/comisiones-servicio-gerencia-servicios.html",
       "role": "commission.page",
-      "sha256": "d5381f5abcac441f8a5b4b71b3068e115c3daa527e55a94e878ba715ddebef5c",
-      "object": "objects/d5381f5abcac441f8a5b4b71b3068e115c3daa527e55a94e878ba715ddebef5c.gz",
-      "captured_at": "2026-12-18T14:22:01.301595+00:00",
-      "size_bytes": 114189
+      "sha256": "74851b0c8da511a733fc51f25d138632004c6d6a94a3c463cfe9846ef91c34d1",
+      "object": "objects/74851b0c8da511a733fc51f25d138632004c6d6a94a3c463cfe9846ef91c34d1.gz",
+      "captured_at": "2026-12-19T13:33:48.869866+00:00",
+      "size_bytes": 114188
     },
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/comisiones-servicio-publico-empleo.html": {
       "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/comisiones-servicio-publico-empleo.html",
       "role": "commission.page",
-      "sha256": "bee50b8f7f050433f5e766356dc9dc467cfea7024b5c675d06b014cc0edaaeb5",
-      "object": "objects/bee50b8f7f050433f5e766356dc9dc467cfea7024b5c675d06b014cc0edaaeb5.gz",
-      "captured_at": "2026-12-16T18:21:50.466900+00:00",
-      "size_bytes": 38858
+      "sha256": "40386d31a367491125d94cab42400d4e48becece79080fb727c358525a8d56d0",
+      "object": "objects/40386d31a367491125d94cab42400d4e48becece79080fb727c358525a8d56d0.gz",
+      "captured_at": "2026-12-19T13:33:49.550503+00:00",
+      "size_bytes": 38857
     },
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/comisiones-servicio.html": {
       "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/comisiones-servicio.html",
       "role": "commission.page",
-      "sha256": "8607f862fcddd2d51dad7fd17950e1e4584c62616e584514f57190dce18ffe3d",
-      "object": "objects/8607f862fcddd2d51dad7fd17950e1e4584c62616e584514f57190dce18ffe3d.gz",
-      "captured_at": "2026-12-16T18:21:51.012856+00:00",
-      "size_bytes": 30424
+      "sha256": "e84d3428c699e2c11a173b8b081b1b889ed5682da245a7ab4e0860aae022ee26",
+      "object": "objects/e84d3428c699e2c11a173b8b081b1b889ed5682da245a7ab4e0860aae022ee26.gz",
+      "captured_at": "2026-12-19T13:33:50.112203+00:00",
+      "size_bytes": 30423
     },
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-agricultura-ganaderia-desarrollo.html": {
       "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-agricultura-ganaderia-desarrollo.html",
       "role": "commission.page",
-      "sha256": "cc2ce23f933a197a450f67da69320109b7f4624e1bb188af32fb65014c03ec55",
-      "object": "objects/cc2ce23f933a197a450f67da69320109b7f4624e1bb188af32fb65014c03ec55.gz",
-      "captured_at": "2026-12-16T18:21:51.630741+00:00",
-      "size_bytes": 57304
+      "sha256": "e45dde2bdef0a94fb84697b46fb082d0f78688f8dfdb1b6a32f260c52d19aa99",
+      "object": "objects/e45dde2bdef0a94fb84697b46fb082d0f78688f8dfdb1b6a32f260c52d19aa99.gz",
+      "captured_at": "2026-12-19T13:33:50.730212+00:00",
+      "size_bytes": 57303
     },
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-cultura-turismo-deporte.html": {
       "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-cultura-turismo-deporte.html",
       "role": "commission.page",
-      "sha256": "ac781b7f6d6bffad8c48c8b38517f203d5234d9e85aa4aa106ecbe11d9d9e584",
-      "object": "objects/ac781b7f6d6bffad8c48c8b38517f203d5234d9e85aa4aa106ecbe11d9d9e584.gz",
-      "captured_at": "2026-12-16T18:21:52.838152+00:00",
-      "size_bytes": 122228
+      "sha256": "335fe952b63b5bb7b3497d2804887ec3e95597ce3211d49ac600aa35b6420f55",
+      "object": "objects/335fe952b63b5bb7b3497d2804887ec3e95597ce3211d49ac600aa35b6420f55.gz",
+      "captured_at": "2026-12-19T13:33:51.614782+00:00",
+      "size_bytes": 122227
     },
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-economia-hacienda.html": {
       "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-economia-hacienda.html",
       "role": "commission.page",
-      "sha256": "e89ab225dd23b98f2323fa925fc70a52aebf4367a0d9e2800595c21e85be26c4",
-      "object": "objects/e89ab225dd23b98f2323fa925fc70a52aebf4367a0d9e2800595c21e85be26c4.gz",
-      "captured_at": "2026-12-18T14:22:04.424428+00:00",
-      "size_bytes": 90135
+      "sha256": "36618a1c8dbd5478e1508838a3fe498fd981172a9dbfb53bcc509d7a3458d467",
+      "object": "objects/36618a1c8dbd5478e1508838a3fe498fd981172a9dbfb53bcc509d7a3458d467.gz",
+      "captured_at": "2026-12-19T13:33:52.472223+00:00",
+      "size_bytes": 90134
     },
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-educacion.html": {
       "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-educacion.html",
       "role": "commission.page",
-      "sha256": "45c270c9e0f6be5496ca27600b635dbe40a6959267c6b6d9d98d27c55cbe5aad",
-      "object": "objects/45c270c9e0f6be5496ca27600b635dbe40a6959267c6b6d9d98d27c55cbe5aad.gz",
-      "captured_at": "2026-12-17T19:56:52.197669+00:00",
-      "size_bytes": 40662
+      "sha256": "bf4e38a5652511d0ad709ec6f99f368bcb4fbcf1093373e1c8d5eb3eacaca7e2",
+      "object": "objects/bf4e38a5652511d0ad709ec6f99f368bcb4fbcf1093373e1c8d5eb3eacaca7e2.gz",
+      "captured_at": "2026-12-19T13:33:53.130922+00:00",
+      "size_bytes": 40661
     },
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-familia-igualdad-oportunidades.html": {
       "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-familia-igualdad-oportunidades.html",
       "role": "commission.page",
-      "sha256": "f2b5a0815fb674a1cf94577fcc4852afb2330c581792d837226fd772dc332dcd",
-      "object": "objects/f2b5a0815fb674a1cf94577fcc4852afb2330c581792d837226fd772dc332dcd.gz",
-      "captured_at": "2026-12-16T18:21:54.853964+00:00",
-      "size_bytes": 45044
+      "sha256": "d7c00cead49a12360a20732c781c39f01a223fe4c8cb54410e58b28fc4aaa1fa",
+      "object": "objects/d7c00cead49a12360a20732c781c39f01a223fe4c8cb54410e58b28fc4aaa1fa.gz",
+      "captured_at": "2026-12-19T13:33:53.881369+00:00",
+      "size_bytes": 45043
     },
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-industria-comercio-empleo.html": {
       "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-industria-comercio-empleo.html",
       "role": "commission.page",
-      "sha256": "227c83434eee66c94f5d179f4c5d6b289c792a1b564afd5da5aeef0aa9e12c95",
-      "object": "objects/227c83434eee66c94f5d179f4c5d6b289c792a1b564afd5da5aeef0aa9e12c95.gz",
-      "captured_at": "2026-12-16T18:21:55.391935+00:00",
-      "size_bytes": 29547
+      "sha256": "67ddeef9371873b657860c8bee3308c6e26435453ee528a7e32cd93ed686f608",
+      "object": "objects/67ddeef9371873b657860c8bee3308c6e26435453ee528a7e32cd93ed686f608.gz",
+      "captured_at": "2026-12-19T13:33:54.706747+00:00",
+      "size_bytes": 29546
     },
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-medio-ambiente-vivienda.html": {
       "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-medio-ambiente-vivienda.html",
       "role": "commission.page",
-      "sha256": "d2428e483e1b2aa7b63e4241476b721cf3055cbfb69c57ea7240f6b9cef15d37",
-      "object": "objects/d2428e483e1b2aa7b63e4241476b721cf3055cbfb69c57ea7240f6b9cef15d37.gz",
-      "captured_at": "2026-12-18T14:22:06.825413+00:00",
-      "size_bytes": 75733
+      "sha256": "1dcb1e9b4f41ffeb2fbe18e11dbd8ba68fca4e8713c93590d005a7b8025c60dc",
+      "object": "objects/1dcb1e9b4f41ffeb2fbe18e11dbd8ba68fca4e8713c93590d005a7b8025c60dc.gz",
+      "captured_at": "2026-12-19T13:33:55.449776+00:00",
+      "size_bytes": 75732
     },
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-movilidad-transformacion-digital.html": {
       "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-movilidad-transformacion-digital.html",
       "role": "commission.page",
-      "sha256": "398761d103a3d0772e34bb9de5cbca994a5c69723ceb09791de240230b287518",
-      "object": "objects/398761d103a3d0772e34bb9de5cbca994a5c69723ceb09791de240230b287518.gz",
-      "captured_at": "2026-12-18T14:22:07.345273+00:00",
-      "size_bytes": 58102
+      "sha256": "05cf8b28d56844cc22f7b90ab1a88ed869dcf2ca6136a2448d33b983e2962154",
+      "object": "objects/05cf8b28d56844cc22f7b90ab1a88ed869dcf2ca6136a2448d33b983e2962154.gz",
+      "captured_at": "2026-12-19T13:33:56.325746+00:00",
+      "size_bytes": 58101
     },
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-presidencia.html": {
       "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-presidencia.html",
       "role": "commission.page",
-      "sha256": "9ac2f0d5d0ab1808a859949f2d73f325d90e1998e7c9b62143bdbeac2a25f017",
-      "object": "objects/9ac2f0d5d0ab1808a859949f2d73f325d90e1998e7c9b62143bdbeac2a25f017.gz",
-      "captured_at": "2026-12-18T14:22:07.964891+00:00",
-      "size_bytes": 52079
+      "sha256": "7cf4d461eabfd307ca0413e3a439de9e59e9472b0b701b0b37dd6e24b5505b8e",
+      "object": "objects/7cf4d461eabfd307ca0413e3a439de9e59e9472b0b701b0b37dd6e24b5505b8e.gz",
+      "captured_at": "2026-12-19T13:33:57.548462+00:00",
+      "size_bytes": 52078
     },
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-sanidad.html": {
       "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-sanidad.html",
       "role": "commission.page",
-      "sha256": "ff1c7a0b6b2596bd4d30ec4f0bbf279fcb00310bcc52cf6bb6ab19a795013b7a",
-      "object": "objects/ff1c7a0b6b2596bd4d30ec4f0bbf279fcb00310bcc52cf6bb6ab19a795013b7a.gz",
-      "captured_at": "2026-12-16T18:21:57.794499+00:00",
-      "size_bytes": 29584
+      "sha256": "0197b608afd4a34d39bddb9194ce8cc6086b4dd27ab8dd11c2edea98de478786",
+      "object": "objects/0197b608afd4a34d39bddb9194ce8cc6086b4dd27ab8dd11c2edea98de478786.gz",
+      "captured_at": "2026-12-19T13:33:58.239283+00:00",
+      "size_bytes": 29583
     },
     "https://empleopublico.jcyl.es/web/jcyl/EmpleoPublico/es/PlantillaSimpleDetalle/1285181891406/Tabla%20Combinada/1285253533815/Tabla?plantillaObligatoria=17PlantillaContenidoTablaCombinada": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/EmpleoPublico/es/PlantillaSimpleDetalle/1285181891406/Tabla%20Combinada/1285253533815/Tabla?plantillaObligatoria=17PlantillaContenidoTablaCombinada",
@@ -220,169 +220,169 @@
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285220239075/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181897955&portal=JCYL_FuncionPublica%3AEmpleoPublico": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285220239075/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181897955&portal=JCYL_FuncionPublica%3AEmpleoPublico",
       "role": "commission.page",
-      "sha256": "37f93e897878c0bb01829a2ec30a0d6b44d0661c0175b62532687277ed917b31",
-      "object": "objects/37f93e897878c0bb01829a2ec30a0d6b44d0661c0175b62532687277ed917b31.gz",
-      "captured_at": "2026-12-18T20:00:54.766658+00:00",
+      "sha256": "695bb2a037ee9f015a8083eec62f7400e794b9061f3a2a097ed07615cc363afa",
+      "object": "objects/695bb2a037ee9f015a8083eec62f7400e794b9061f3a2a097ed07615cc363afa.gz",
+      "captured_at": "2026-12-19T13:34:06.507751+00:00",
       "size_bytes": 6714
     },
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285237728970/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285200365845&portal=JCYL_FuncionPublica%3AEmpleoPublico": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285237728970/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285200365845&portal=JCYL_FuncionPublica%3AEmpleoPublico",
       "role": "commission.page",
-      "sha256": "cbcd283b57b5e5d4a20e9c895516b49f9442b1e55773d117f194c819176a9592",
-      "object": "objects/cbcd283b57b5e5d4a20e9c895516b49f9442b1e55773d117f194c819176a9592.gz",
-      "captured_at": "2026-12-18T20:00:55.481438+00:00",
+      "sha256": "8c4dafc772a92f2dd88d9650fb794c27f8628f39184795c0f38f0bc4eac73056",
+      "object": "objects/8c4dafc772a92f2dd88d9650fb794c27f8628f39184795c0f38f0bc4eac73056.gz",
+      "captured_at": "2026-12-19T13:34:07.211021+00:00",
       "size_bytes": 8090
     },
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285253533815/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181891406&portal=JCYL_FuncionPublica%3AEmpleoPublico": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285253533815/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181891406&portal=JCYL_FuncionPublica%3AEmpleoPublico",
       "role": "commission.page",
-      "sha256": "d441121e0c5d2c0fb1fb43374d91cee6740afd0153fead7c2d1fb0ff6d02f225",
-      "object": "objects/d441121e0c5d2c0fb1fb43374d91cee6740afd0153fead7c2d1fb0ff6d02f225.gz",
-      "captured_at": "2026-12-18T20:00:56.044428+00:00",
+      "sha256": "208a85c9bb89df0ec8cd475d8ec3ae2aabfb7162c95acdcf556ff2183942f49f",
+      "object": "objects/208a85c9bb89df0ec8cd475d8ec3ae2aabfb7162c95acdcf556ff2183942f49f.gz",
+      "captured_at": "2026-12-19T13:34:07.687716+00:00",
       "size_bytes": 4141
     },
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285361211737/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181909795&portal=JCYL_FuncionPublica%3AEmpleoPublico": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285361211737/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181909795&portal=JCYL_FuncionPublica%3AEmpleoPublico",
       "role": "commission.page",
-      "sha256": "770c4bba6bc7c7c5610e05cc08eca0c78adffd8288954b92d63f3dad5ad361ac",
-      "object": "objects/770c4bba6bc7c7c5610e05cc08eca0c78adffd8288954b92d63f3dad5ad361ac.gz",
-      "captured_at": "2026-12-18T20:00:56.626655+00:00",
+      "sha256": "2f385341de7670e531c68628f48d19c0c7d2816f1551f8916e5137f4130b42f2",
+      "object": "objects/2f385341de7670e531c68628f48d19c0c7d2816f1551f8916e5137f4130b42f2.gz",
+      "captured_at": "2026-12-19T13:34:08.190258+00:00",
       "size_bytes": 3483
     },
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285361216030/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181909795&portal=JCYL_FuncionPublica%3AEmpleoPublico": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285361216030/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181909795&portal=JCYL_FuncionPublica%3AEmpleoPublico",
       "role": "commission.page",
-      "sha256": "055f11b1d79a48c4e4b49e3dd2fc3325edf1538bbfe0789817a79f67b623c860",
-      "object": "objects/055f11b1d79a48c4e4b49e3dd2fc3325edf1538bbfe0789817a79f67b623c860.gz",
-      "captured_at": "2026-12-18T20:00:57.194230+00:00",
+      "sha256": "94f1ee86acc0b08944167d6f2a0d53d15326b0470dcccdf2002320f04d2c0e5b",
+      "object": "objects/94f1ee86acc0b08944167d6f2a0d53d15326b0470dcccdf2002320f04d2c0e5b.gz",
+      "captured_at": "2026-12-19T13:34:08.711330+00:00",
       "size_bytes": 4079
     },
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285361220360/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181909795&portal=JCYL_FuncionPublica%3AEmpleoPublico": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285361220360/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181909795&portal=JCYL_FuncionPublica%3AEmpleoPublico",
       "role": "commission.page",
-      "sha256": "9b1815f5edfab4839750c268a0550b6e6a262524552ac23daadf71c7115f1c21",
-      "object": "objects/9b1815f5edfab4839750c268a0550b6e6a262524552ac23daadf71c7115f1c21.gz",
-      "captured_at": "2026-12-18T20:00:57.787937+00:00",
+      "sha256": "7cd0efdc73b857522f45e9964a7b840333c228bb3f7ea41bc0924c2545f422f0",
+      "object": "objects/7cd0efdc73b857522f45e9964a7b840333c228bb3f7ea41bc0924c2545f422f0.gz",
+      "captured_at": "2026-12-19T13:34:09.219711+00:00",
       "size_bytes": 6105
     },
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285375938380/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285200371149&portal=JCYL_FuncionPublica%3AEmpleoPublico": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285375938380/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285200371149&portal=JCYL_FuncionPublica%3AEmpleoPublico",
       "role": "commission.page",
-      "sha256": "6c14e3c82365db5c10c6f46d94e916f155838ea5faa18edc5a73f0b238bfed74",
-      "object": "objects/6c14e3c82365db5c10c6f46d94e916f155838ea5faa18edc5a73f0b238bfed74.gz",
-      "captured_at": "2026-12-18T20:00:58.369977+00:00",
-      "size_bytes": 4473
+      "sha256": "2606b2f80ef33609d91b0e8bf9a17574013a87162e98240d9cd7fb98854ddb93",
+      "object": "objects/2606b2f80ef33609d91b0e8bf9a17574013a87162e98240d9cd7fb98854ddb93.gz",
+      "captured_at": "2026-12-19T13:34:09.809866+00:00",
+      "size_bytes": 4472
     },
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285394238438/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181891406&portal=JCYL_FuncionPublica%3AEmpleoPublico": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285394238438/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181891406&portal=JCYL_FuncionPublica%3AEmpleoPublico",
       "role": "commission.page",
-      "sha256": "9b735faa541ee1ed6be5dafb790f4055083765c0456defbb53a74fddaa770e8b",
-      "object": "objects/9b735faa541ee1ed6be5dafb790f4055083765c0456defbb53a74fddaa770e8b.gz",
-      "captured_at": "2026-12-18T20:00:58.952800+00:00",
-      "size_bytes": 4184
+      "sha256": "492e99813dcf2904192bb824ade914f73445c9f22314f8f28e9a7add828613ee",
+      "object": "objects/492e99813dcf2904192bb824ade914f73445c9f22314f8f28e9a7add828613ee.gz",
+      "captured_at": "2026-12-19T13:34:10.286075+00:00",
+      "size_bytes": 4183
     },
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285474722427/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181891406&portal=JCYL_FuncionPublica%3AEmpleoPublico": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285474722427/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181891406&portal=JCYL_FuncionPublica%3AEmpleoPublico",
       "role": "commission.page",
-      "sha256": "c23fd192b40db461235e1dcdd71c81a85b15aae319d0cb243fc38f3a2fd975b4",
-      "object": "objects/c23fd192b40db461235e1dcdd71c81a85b15aae319d0cb243fc38f3a2fd975b4.gz",
-      "captured_at": "2026-12-18T20:00:59.668091+00:00",
+      "sha256": "a31aa99292f92e8cc06d28b326855c039fddf396099518ebdb1fa89586c2c39e",
+      "object": "objects/a31aa99292f92e8cc06d28b326855c039fddf396099518ebdb1fa89586c2c39e.gz",
+      "captured_at": "2026-12-19T13:34:10.757868+00:00",
       "size_bytes": 4072
     },
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285480287622/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285200371149&portal=JCYL_FuncionPublica%3AEmpleoPublico": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285480287622/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285200371149&portal=JCYL_FuncionPublica%3AEmpleoPublico",
       "role": "commission.page",
-      "sha256": "8acbb20cc4b641e8ede551a1883ad54e4e17be30e8fc079c4c92da461c352453",
-      "object": "objects/8acbb20cc4b641e8ede551a1883ad54e4e17be30e8fc079c4c92da461c352453.gz",
-      "captured_at": "2026-12-18T20:01:00.308616+00:00",
-      "size_bytes": 4754
+      "sha256": "279c0b5b978e3db83516b459497b2e1757b58b95a7322c33f67936a095c1549b",
+      "object": "objects/279c0b5b978e3db83516b459497b2e1757b58b95a7322c33f67936a095c1549b.gz",
+      "captured_at": "2026-12-19T13:34:11.319945+00:00",
+      "size_bytes": 4753
     },
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285480383625/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285200371149&portal=JCYL_FuncionPublica%3AEmpleoPublico": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285480383625/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285200371149&portal=JCYL_FuncionPublica%3AEmpleoPublico",
       "role": "commission.page",
-      "sha256": "4d078f3fb424ca6cb7380597e5076b320260fcbae9c80079a51eb78171be7056",
-      "object": "objects/4d078f3fb424ca6cb7380597e5076b320260fcbae9c80079a51eb78171be7056.gz",
-      "captured_at": "2026-12-18T20:01:00.893879+00:00",
-      "size_bytes": 3654
+      "sha256": "a511fed7dadf31aed997c4b3befbbba7e7015c681395ca9eec712d3a89750d68",
+      "object": "objects/a511fed7dadf31aed997c4b3befbbba7e7015c681395ca9eec712d3a89750d68.gz",
+      "captured_at": "2026-12-19T13:34:11.756243+00:00",
+      "size_bytes": 3653
     },
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285482357360/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285200365845&portal=JCYL_FuncionPublica%3AEmpleoPublico": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285482357360/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285200365845&portal=JCYL_FuncionPublica%3AEmpleoPublico",
       "role": "commission.page",
-      "sha256": "749ae8f04630e10614131ff2658dbb910067f9063fde3b0a9884dea3d0dce6b2",
-      "object": "objects/749ae8f04630e10614131ff2658dbb910067f9063fde3b0a9884dea3d0dce6b2.gz",
-      "captured_at": "2026-12-18T20:01:01.468975+00:00",
-      "size_bytes": 3811
+      "sha256": "2858f39bc7540c1b33cba8b9023a31573abbe9da7006795a8cb30d00a2b00651",
+      "object": "objects/2858f39bc7540c1b33cba8b9023a31573abbe9da7006795a8cb30d00a2b00651.gz",
+      "captured_at": "2026-12-19T13:34:12.230709+00:00",
+      "size_bytes": 3812
     },
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285513023310/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181909795&portal=JCYL_FuncionPublica%3AEmpleoPublico": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285513023310/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181909795&portal=JCYL_FuncionPublica%3AEmpleoPublico",
       "role": "commission.page",
-      "sha256": "02ab204ae7822099152e2b9d1fe4fc9f598501896c3397290843ab054488d2ea",
-      "object": "objects/02ab204ae7822099152e2b9d1fe4fc9f598501896c3397290843ab054488d2ea.gz",
-      "captured_at": "2026-12-18T20:01:02.056355+00:00",
-      "size_bytes": 5536
+      "sha256": "0b90afdad38c1f63d97564b1ddc550b8a6fa5c9dfd49749e29cfaad615e66c6d",
+      "object": "objects/0b90afdad38c1f63d97564b1ddc550b8a6fa5c9dfd49749e29cfaad615e66c6d.gz",
+      "captured_at": "2026-12-19T13:34:12.734386+00:00",
+      "size_bytes": 5538
     },
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285578643831/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181908487&portal=JCYL_FuncionPublica%3AEmpleoPublico": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285578643831/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181908487&portal=JCYL_FuncionPublica%3AEmpleoPublico",
       "role": "commission.page",
-      "sha256": "0da7a55ceeee43cabe9404a704eefd2d55efa95429062cf89b14cd25776bb4c3",
-      "object": "objects/0da7a55ceeee43cabe9404a704eefd2d55efa95429062cf89b14cd25776bb4c3.gz",
-      "captured_at": "2026-12-18T20:01:02.618004+00:00",
-      "size_bytes": 3545
+      "sha256": "fb601b2b48ebbd9c53e23c28cda6cf1d0988d97c13ee5504548dfb59044540c6",
+      "object": "objects/fb601b2b48ebbd9c53e23c28cda6cf1d0988d97c13ee5504548dfb59044540c6.gz",
+      "captured_at": "2026-12-19T13:34:13.301215+00:00",
+      "size_bytes": 3547
     },
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285607341530/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181891406&portal=JCYL_FuncionPublica%3AEmpleoPublico": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285607341530/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181891406&portal=JCYL_FuncionPublica%3AEmpleoPublico",
       "role": "commission.page",
-      "sha256": "6b11bf48c61dd463fb8980713b0b1b6ea4c8306a2eb556b7aea1cd25c35bef76",
-      "object": "objects/6b11bf48c61dd463fb8980713b0b1b6ea4c8306a2eb556b7aea1cd25c35bef76.gz",
-      "captured_at": "2026-12-18T20:01:03.209436+00:00",
-      "size_bytes": 4127
+      "sha256": "6d1e5e83334f11ab5ef897b229255fda68dd42adf908c2d85ebaa9c80b12a855",
+      "object": "objects/6d1e5e83334f11ab5ef897b229255fda68dd42adf908c2d85ebaa9c80b12a855.gz",
+      "captured_at": "2026-12-19T13:34:13.792894+00:00",
+      "size_bytes": 4129
     },
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285607403309/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285200371149&portal=JCYL_FuncionPublica%3AEmpleoPublico": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285607403309/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285200371149&portal=JCYL_FuncionPublica%3AEmpleoPublico",
       "role": "commission.page",
-      "sha256": "6bc196b5de1fdd1e4508e7197dbe6df5bf4d2b61dd652bc5f81d52a4eeeb3d23",
-      "object": "objects/6bc196b5de1fdd1e4508e7197dbe6df5bf4d2b61dd652bc5f81d52a4eeeb3d23.gz",
-      "captured_at": "2026-12-18T20:01:03.785163+00:00",
-      "size_bytes": 4108
+      "sha256": "d4226415602e85dac1fa6bd9722501a755f77acf7ae44b4b3b72b7ab5fae14b0",
+      "object": "objects/d4226415602e85dac1fa6bd9722501a755f77acf7ae44b4b3b72b7ab5fae14b0.gz",
+      "captured_at": "2026-12-19T13:34:14.289292+00:00",
+      "size_bytes": 4110
     },
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285611061964/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181909795&portal=JCYL_FuncionPublica%3AEmpleoPublico": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285611061964/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181909795&portal=JCYL_FuncionPublica%3AEmpleoPublico",
       "role": "commission.page",
-      "sha256": "ea161da328dddabb765b46ecbcd39d58a97090e9c1d384f2691d87a65e9fe1b3",
-      "object": "objects/ea161da328dddabb765b46ecbcd39d58a97090e9c1d384f2691d87a65e9fe1b3.gz",
-      "captured_at": "2026-12-18T20:01:04.396690+00:00",
-      "size_bytes": 4528
+      "sha256": "6597b22b2aa904980f3d47a989c4788ada7957c5f382783e4e196af53e8a2765",
+      "object": "objects/6597b22b2aa904980f3d47a989c4788ada7957c5f382783e4e196af53e8a2765.gz",
+      "captured_at": "2026-12-19T13:34:14.780787+00:00",
+      "size_bytes": 4529
     },
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285616844887/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181897955&portal=JCYL_FuncionPublica%3AEmpleoPublico": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285616844887/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181897955&portal=JCYL_FuncionPublica%3AEmpleoPublico",
       "role": "commission.page",
-      "sha256": "297ba475d2ad9c5353a66b4726ca98447488cd5b1cbb9b61c59b9079e4706c27",
-      "object": "objects/297ba475d2ad9c5353a66b4726ca98447488cd5b1cbb9b61c59b9079e4706c27.gz",
-      "captured_at": "2026-12-18T20:01:05.000576+00:00",
-      "size_bytes": 4659
+      "sha256": "629dfd661af4cbd80d2b9d103a4f5c9c0b3b03f4da637f693d1baf40baf18a97",
+      "object": "objects/629dfd661af4cbd80d2b9d103a4f5c9c0b3b03f4da637f693d1baf40baf18a97.gz",
+      "captured_at": "2026-12-19T13:34:15.359460+00:00",
+      "size_bytes": 4660
     },
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285616845877/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181897955&portal=JCYL_FuncionPublica%3AEmpleoPublico": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285616845877/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181897955&portal=JCYL_FuncionPublica%3AEmpleoPublico",
       "role": "commission.page",
-      "sha256": "4378d2a2646013cf244607fcd117c1b02c11a5975b04dbe93cfa1721996a89a5",
-      "object": "objects/4378d2a2646013cf244607fcd117c1b02c11a5975b04dbe93cfa1721996a89a5.gz",
-      "captured_at": "2026-12-18T20:01:05.596257+00:00",
+      "sha256": "5683c9aa3ad2925407f0668781ad1841ab6d71a84f91a830a9adc41e84947b94",
+      "object": "objects/5683c9aa3ad2925407f0668781ad1841ab6d71a84f91a830a9adc41e84947b94.gz",
+      "captured_at": "2026-12-19T13:34:16.037304+00:00",
       "size_bytes": 6681
     },
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285616857623/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181897955&portal=JCYL_FuncionPublica%3AEmpleoPublico": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285616857623/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181897955&portal=JCYL_FuncionPublica%3AEmpleoPublico",
       "role": "commission.page",
-      "sha256": "ad76bdffa39d02b20312a8feaecb4a3815322711be59fba8e0e1b86ccd017072",
-      "object": "objects/ad76bdffa39d02b20312a8feaecb4a3815322711be59fba8e0e1b86ccd017072.gz",
-      "captured_at": "2026-12-18T20:01:06.239785+00:00",
+      "sha256": "ab28ddb213c261f60386d463793bc11be91ee1f998a1f1bc7bf3091d353db8d2",
+      "object": "objects/ab28ddb213c261f60386d463793bc11be91ee1f998a1f1bc7bf3091d353db8d2.gz",
+      "captured_at": "2026-12-19T13:34:16.509484+00:00",
       "size_bytes": 7671
     },
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285623010760/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285200365845&portal=JCYL_FuncionPublica%3AEmpleoPublico": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285623010760/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285200365845&portal=JCYL_FuncionPublica%3AEmpleoPublico",
       "role": "commission.page",
-      "sha256": "42644b0db00ed09bf4d665ac4029a306fcb526f5755073e248d58b2fc33bb11c",
-      "object": "objects/42644b0db00ed09bf4d665ac4029a306fcb526f5755073e248d58b2fc33bb11c.gz",
-      "captured_at": "2026-12-18T20:01:06.925609+00:00",
+      "sha256": "c744c7c2a9e0b449b47042fa365c4ad1c50b0dd6c143a1853685338814c42b8a",
+      "object": "objects/c744c7c2a9e0b449b47042fa365c4ad1c50b0dd6c143a1853685338814c42b8a.gz",
+      "captured_at": "2026-12-19T13:34:17.116216+00:00",
       "size_bytes": 7882
     },
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285681206988/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181908487&portal=JCYL_FuncionPublica%3AEmpleoPublico": {
@@ -916,9 +916,9 @@
     "https://analisis.datosabiertos.jcyl.es/api/explore/v2.1/catalog/datasets/estadisticas-de-personal/exports/json": {
       "url": "https://analisis.datosabiertos.jcyl.es/api/explore/v2.1/catalog/datasets/estadisticas-de-personal/exports/json",
       "role": "statistics.export",
-      "sha256": "6025c9b88b30b1d7b439a9597ecec1901b1c3b97d6c0a41c67c2a597823f3f25",
-      "object": "objects/6025c9b88b30b1d7b439a9597ecec1901b1c3b97d6c0a41c67c2a597823f3f25.gz",
-      "captured_at": "2026-12-18T20:02:17.557091+00:00",
+      "sha256": "2d7b0a2a06a48ab9638175cf70c1bc128ebbaec5ab896cdda6925f81e55eb77c",
+      "object": "objects/2d7b0a2a06a48ab9638175cf70c1bc128ebbaec5ab896cdda6925f81e55eb77c.gz",
+      "captured_at": "2026-12-19T13:35:17.054058+00:00",
       "size_bytes": 15505444
     },
     "https://empleopublico.jcyl.es/web/jcyl/EmpleoPublico/es/PlantillaSimpleDetalle/1285181891406/Tabla%20Combinada/1285253533815/Tabla?plantillaObligatoria=17PlantillaContenidoTablaCombinada#saltar-inicio": {
@@ -1196,9 +1196,9 @@
     "https://bocyl.jcyl.es/": {
       "url": "https://bocyl.jcyl.es/",
       "role": "bocyl.portal",
-      "sha256": "eceaec60cb79e56c39cd80ee183929815b3f6189a2807c563d8932612ed4b63e",
-      "object": "objects/eceaec60cb79e56c39cd80ee183929815b3f6189a2807c563d8932612ed4b63e.gz",
-      "captured_at": "2026-12-18T20:03:17.300574+00:00",
+      "sha256": "e6f21020daec5bf3067a5071d499dc44bcc741d3158526c174af432c99681148",
+      "object": "objects/e6f21020daec5bf3067a5071d499dc44bcc741d3158526c174af432c99681148.gz",
+      "captured_at": "2026-12-19T13:36:02.028363+00:00",
       "size_bytes": 16881
     },
     "https://bocyl.jcyl.es/boletin.do?fechaBoletin=21/10/2026": {
@@ -3592,34 +3592,34 @@
     "https://empleopublico.jcyl.es/web/jcyl/EmpleoPublico/es/Plantilla100Detalle/1277227614255/Convocatoria/1285519739316/Empleo": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/EmpleoPublico/es/Plantilla100Detalle/1277227614255/Convocatoria/1285519739316/Empleo",
       "role": "selection.page",
-      "sha256": "7c981d46b5a2b73778d481909f6a5445b73260e2bb03ae9110d768743e5a7ebd",
-      "object": "objects/7c981d46b5a2b73778d481909f6a5445b73260e2bb03ae9110d768743e5a7ebd.gz",
-      "captured_at": "2026-12-17T19:58:16.701381+00:00",
-      "size_bytes": 44342
+      "sha256": "fc85d7736b2d1e0d7c96678c0aec9b38379f23e32bc549f6b7a7afdd9c83f084",
+      "object": "objects/fc85d7736b2d1e0d7c96678c0aec9b38379f23e32bc549f6b7a7afdd9c83f084.gz",
+      "captured_at": "2026-12-19T13:35:17.681795+00:00",
+      "size_bytes": 44368
     },
     "https://empleopublico.jcyl.es/web/jcyl/EmpleoPublico/es/Plantilla100Detalle/1277227614255/Convocatoria/1285661523292/Empleo": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/EmpleoPublico/es/Plantilla100Detalle/1277227614255/Convocatoria/1285661523292/Empleo",
       "role": "selection.page",
-      "sha256": "7e92dd78aa0e8ca32f8c3c9b85290dfb517d471df39eb3904ec5806878ee012f",
-      "object": "objects/7e92dd78aa0e8ca32f8c3c9b85290dfb517d471df39eb3904ec5806878ee012f.gz",
-      "captured_at": "2026-12-17T19:58:17.319706+00:00",
+      "sha256": "d8cbdc91cdc95767d44a61571499c4b4dd76668e2c5a562b2f51bbfb4a11567f",
+      "object": "objects/d8cbdc91cdc95767d44a61571499c4b4dd76668e2c5a562b2f51bbfb4a11567f.gz",
+      "captured_at": "2026-12-19T13:35:18.271187+00:00",
       "size_bytes": 36405
     },
     "https://empleopublico.jcyl.es/web/jcyl/EmpleoPublico/es/Plantilla100Detalle/1284572429695/Convocatoria/1285664972128/Empleo": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/EmpleoPublico/es/Plantilla100Detalle/1284572429695/Convocatoria/1285664972128/Empleo",
       "role": "selection.page",
-      "sha256": "c17bec19cb9b69fb7339bacb20a484269232377ac623768aec5db7b17f6ba225",
-      "object": "objects/c17bec19cb9b69fb7339bacb20a484269232377ac623768aec5db7b17f6ba225.gz",
-      "captured_at": "2026-12-17T19:58:17.944780+00:00",
-      "size_bytes": 38240
+      "sha256": "7f27cbd6109eb12f2514427635ddf0efc82f9790e2d64ef6f648a8ee3763e120",
+      "object": "objects/7f27cbd6109eb12f2514427635ddf0efc82f9790e2d64ef6f648a8ee3763e120.gz",
+      "captured_at": "2026-12-19T13:35:18.952818+00:00",
+      "size_bytes": 38242
     },
     "https://empleopublico.jcyl.es/web/jcyl/EmpleoPublico/es/Plantilla100Detalle/1280387500591/Convocatoria/1285689788852/Empleo": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/EmpleoPublico/es/Plantilla100Detalle/1280387500591/Convocatoria/1285689788852/Empleo",
       "role": "selection.page",
-      "sha256": "28b018372ad1764f62d116dce67ab99f8a5fbc21ab5e712d621cc87526dd7e31",
-      "object": "objects/28b018372ad1764f62d116dce67ab99f8a5fbc21ab5e712d621cc87526dd7e31.gz",
-      "captured_at": "2026-12-17T19:58:18.589083+00:00",
-      "size_bytes": 34831
+      "sha256": "fc0c469887102839d7abfe1c079dcc28bbb265e94ff93f00f8c8a7f9ad2033d9",
+      "object": "objects/fc0c469887102839d7abfe1c079dcc28bbb265e94ff93f00f8c8a7f9ad2033d9.gz",
+      "captured_at": "2026-12-19T13:35:20.056276+00:00",
+      "size_bytes": 34836
     },
     "https://empleopublico.jcyl.es/web/jcyl/binarios/301/462/2_24651_anuncio_para_gestor.pdf?blobheader=application%2Fpdf%3Bcharset%3DUTF-8&blobnocache=true": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/binarios/301/462/2_24651_anuncio_para_gestor.pdf?blobheader=application%2Fpdf%3Bcharset%3DUTF-8&blobnocache=true",
@@ -5766,9 +5766,9 @@
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285699103309/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285675553016&portal=JCYL_FuncionPublica%3AEmpleoPublico": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285699103309/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285675553016&portal=JCYL_FuncionPublica%3AEmpleoPublico",
       "role": "commission.page",
-      "sha256": "f28d360270b9c6453719586eabb8d6befae4e38535edaf07dfe6908da74c8cde",
-      "object": "objects/f28d360270b9c6453719586eabb8d6befae4e38535edaf07dfe6908da74c8cde.gz",
-      "captured_at": "2026-12-18T20:02:53.336745+00:00",
+      "sha256": "77153f201d9e57eb8e58e3c117e3def23378ee209565492e7228532122af8085",
+      "object": "objects/77153f201d9e57eb8e58e3c117e3def23378ee209565492e7228532122af8085.gz",
+      "captured_at": "2026-12-19T13:35:42.482355+00:00",
       "size_bytes": 3806
     },
     "https://empleopublico.jcyl.es/web/jcyl/binarios/322/482/adjudicaciones_2026_26_de_noviembre_metadata-1.pdf?blobheader=application%2Fpdf%3Bcharset%3DUTF-8&blobnocache=true": {
@@ -5822,10 +5822,10 @@
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285699200112/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181908487&portal=JCYL_FuncionPublica%3AEmpleoPublico": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285699200112/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181908487&portal=JCYL_FuncionPublica%3AEmpleoPublico",
       "role": "commission.page",
-      "sha256": "a338eb67ed9911f7d59e9d8dab0ccbf17dbf95ff5b18bef639f382057d717a70",
-      "object": "objects/a338eb67ed9911f7d59e9d8dab0ccbf17dbf95ff5b18bef639f382057d717a70.gz",
-      "captured_at": "2026-12-18T20:03:08.541911+00:00",
-      "size_bytes": 4020
+      "sha256": "efc9324d01edae6a59a715211ae76cfee8dc0283b9fb8bdb86b1dbddc6fa3d2c",
+      "object": "objects/efc9324d01edae6a59a715211ae76cfee8dc0283b9fb8bdb86b1dbddc6fa3d2c.gz",
+      "captured_at": "2026-12-19T13:35:54.998805+00:00",
+      "size_bytes": 4021
     },
     "https://empleopublico.jcyl.es/web/jcyl/binarios/646/26/acuerdos_adoptados_2026.xlsx?blobheader=application%2Fvnd.openxmlformats-officedocument.spreadsheetml.sheet&blobheadername2=Cache-Control&blobheadername3=Expires&blobheadername4=site&blobheadervalue2=no-store%2Cno-cache%2Cmust-revalidate&blobheadervalue3=0&blobheadervalue4=JCYL_MedioAmbiente&blobnocache=true": {
       "url": "https://empleopublico.jcyl.es/web/jcyl/binarios/646/26/acuerdos_adoptados_2026.xlsx?blobheader=application%2Fvnd.openxmlformats-officedocument.spreadsheetml.sheet&blobheadername2=Cache-Control&blobheadername3=Expires&blobheadername4=site&blobheadervalue2=no-store%2Cno-cache%2Cmust-revalidate&blobheadervalue3=0&blobheadervalue4=JCYL_MedioAmbiente&blobnocache=true",
@@ -9487,12 +9487,12 @@
     "https://bocyl.jcyl.es/boletines/2026/12/18/pdf/BOCYL-D-18122026-243-5.pdf": {
       "url": "https://bocyl.jcyl.es/boletines/2026/12/18/pdf/BOCYL-D-18122026-243-5.pdf",
       "role": "bocyl.notice.pdf",
-      "sha256": "e6829fec7d0ea33f0244dce9ef7c84eb6a2640bc423cae152aa770cbb55451d2",
-      "text_object": "texts/e6829fec7d0ea33f0244dce9ef7c84eb6a2640bc423cae152aa770cbb55451d2.txt",
+      "sha256": "79b92a348b1748e9acd4aef9bbe602db88b48a3b0a0709bd1ea092c1b3e26acf",
+      "text_object": "texts/79b92a348b1748e9acd4aef9bbe602db88b48a3b0a0709bd1ea092c1b3e26acf.txt",
       "text_sha256": "fd7ea7b3e2729be8290a9c9220a42f4e96e1e42b7649ee9b57743076839fe9f1",
       "text_size_bytes": 31878,
       "original_bytes_verified": true,
-      "captured_at": "2026-12-18T14:24:16.580368+00:00",
+      "captured_at": "2026-12-19T13:36:10.394818+00:00",
       "size_bytes": 979953
     },
     "https://bocyl.jcyl.es/html/2026/12/18/html/BOCYL-D-18122026-243-6.do": {
@@ -9506,12 +9506,12 @@
     "https://bocyl.jcyl.es/boletines/2026/12/18/pdf/BOCYL-D-18122026-243-6.pdf": {
       "url": "https://bocyl.jcyl.es/boletines/2026/12/18/pdf/BOCYL-D-18122026-243-6.pdf",
       "role": "bocyl.notice.pdf",
-      "sha256": "8c1f209f97da9d344059ec07020ffed5a8f7d6bb2e925730e015ca6a19029c99",
-      "text_object": "texts/8c1f209f97da9d344059ec07020ffed5a8f7d6bb2e925730e015ca6a19029c99.txt",
+      "sha256": "ac7d68c21d0524b313e568923e0783bddbf2325b1cc4095439d09b872454ac33",
+      "text_object": "texts/ac7d68c21d0524b313e568923e0783bddbf2325b1cc4095439d09b872454ac33.txt",
       "text_sha256": "69df9e6879b330bbb6d188c2a9be75e9718c50aca7e44cb5183f8d252843b738",
       "text_size_bytes": 5350,
       "original_bytes_verified": true,
-      "captured_at": "2026-12-18T14:24:17.933016+00:00",
+      "captured_at": "2026-12-19T13:36:12.255841+00:00",
       "size_bytes": 846922
     },
     "https://bocyl.jcyl.es/html/2026/12/18/html/BOCYL-D-18122026-243-7.do": {
@@ -9525,12 +9525,12 @@
     "https://bocyl.jcyl.es/boletines/2026/12/18/pdf/BOCYL-D-18122026-243-7.pdf": {
       "url": "https://bocyl.jcyl.es/boletines/2026/12/18/pdf/BOCYL-D-18122026-243-7.pdf",
       "role": "bocyl.notice.pdf",
-      "sha256": "e511cdcb868f54f830fef57323062cfe81b41f4dc6755c13818844222f1179bc",
-      "text_object": "texts/e511cdcb868f54f830fef57323062cfe81b41f4dc6755c13818844222f1179bc.txt",
+      "sha256": "845945e4101d57d1a3e288a27a4379d777a0733eef76282e1fc6f74bbe202849",
+      "text_object": "texts/845945e4101d57d1a3e288a27a4379d777a0733eef76282e1fc6f74bbe202849.txt",
       "text_sha256": "976c4c3ee9369e05426e873675b0bf4719c63b6dfa5057db8bc5c86f76d11fa9",
       "text_size_bytes": 5274,
       "original_bytes_verified": true,
-      "captured_at": "2026-12-18T14:24:19.182969+00:00",
+      "captured_at": "2026-12-19T13:36:14.129967+00:00",
       "size_bytes": 847138
     },
     "https://bocyl.jcyl.es/html/2026/12/18/html/BOCYL-D-18122026-243-8.do": {
@@ -9582,12 +9582,12 @@
     "https://bocyl.jcyl.es/boletines/2026/12/18/pdf/BOCYL-D-18122026-243-10.pdf": {
       "url": "https://bocyl.jcyl.es/boletines/2026/12/18/pdf/BOCYL-D-18122026-243-10.pdf",
       "role": "bocyl.notice.pdf",
-      "sha256": "f6577956aca3755f55f5df708194377e456973f4fbd8c7c76d74d261781f85bb",
-      "text_object": "texts/f6577956aca3755f55f5df708194377e456973f4fbd8c7c76d74d261781f85bb.txt",
+      "sha256": "139ab1f25924e9dc3f3b85864f3f5338c195b2e59c6d8a58a73c775a8b6ee8ed",
+      "text_object": "texts/139ab1f25924e9dc3f3b85864f3f5338c195b2e59c6d8a58a73c775a8b6ee8ed.txt",
       "text_sha256": "29e3c255b0f9a3a0fb768d00568f3ea451276f35cc8bae53c9e83a7a781a0dd3",
       "text_size_bytes": 3738,
       "original_bytes_verified": true,
-      "captured_at": "2026-12-18T14:24:23.460101+00:00",
+      "captured_at": "2026-12-19T13:36:19.019213+00:00",
       "size_bytes": 793123
     },
     "https://bocyl.jcyl.es/html/2026/12/18/html/BOCYL-D-18122026-243-11.do": {
@@ -9883,6 +9883,14 @@
         "object": "objects/edc7cd8090bdaf70c8d8b95a860608504a7d52e93ab2f6e18fe9cfa846ec1cbd.gz",
         "captured_at": "2026-12-16T18:21:47.845866+00:00",
         "size_bytes": 36631
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/comisiones-consejeria.html",
+        "role": "commission.page",
+        "sha256": "d4bf489bec1a792e3d40f8b5a681de896e3615e5e638441dcc974e1169d0df19",
+        "object": "objects/d4bf489bec1a792e3d40f8b5a681de896e3615e5e638441dcc974e1169d0df19.gz",
+        "captured_at": "2026-12-19T13:33:46.693809+00:00",
+        "size_bytes": 36630
       }
     ],
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/comisiones-servicio-consejeria.html": [
@@ -10205,6 +10213,14 @@
         "object": "objects/79965e7fe395f8fb307653ea10999488b89bf23b61bbcd1205bf0a1723b28ad9.gz",
         "captured_at": "2026-12-18T14:21:59.790138+00:00",
         "size_bytes": 74644
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/comisiones-servicio-consejeria.html",
+        "role": "commission.page",
+        "sha256": "b1510bef7fd693bf4ce6c74755835374e5829eabfba7454011db61e05abb86a1",
+        "object": "objects/b1510bef7fd693bf4ce6c74755835374e5829eabfba7454011db61e05abb86a1.gz",
+        "captured_at": "2026-12-19T13:33:47.429611+00:00",
+        "size_bytes": 74643
       }
     ],
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/comisiones-servicio-gerencia-regional.html": [
@@ -10463,6 +10479,14 @@
         "object": "objects/a5d8e904047727d97ed481a2ce6cd836acb9097e33f94135c14f3e1c9a66d636.gz",
         "captured_at": "2026-12-16T18:21:49.227865+00:00",
         "size_bytes": 49450
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/comisiones-servicio-gerencia-regional.html",
+        "role": "commission.page",
+        "sha256": "dc10cf20c1f2880ae78c080db606b894738157e62b2cd2f6db9255d83289cc01",
+        "object": "objects/dc10cf20c1f2880ae78c080db606b894738157e62b2cd2f6db9255d83289cc01.gz",
+        "captured_at": "2026-12-19T13:33:48.071812+00:00",
+        "size_bytes": 49449
       }
     ],
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/comisiones-servicio-gerencia-servicios.html": [
@@ -10753,6 +10777,14 @@
         "object": "objects/d5381f5abcac441f8a5b4b71b3068e115c3daa527e55a94e878ba715ddebef5c.gz",
         "captured_at": "2026-12-18T14:22:01.301595+00:00",
         "size_bytes": 114189
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/comisiones-servicio-gerencia-servicios.html",
+        "role": "commission.page",
+        "sha256": "74851b0c8da511a733fc51f25d138632004c6d6a94a3c463cfe9846ef91c34d1",
+        "object": "objects/74851b0c8da511a733fc51f25d138632004c6d6a94a3c463cfe9846ef91c34d1.gz",
+        "captured_at": "2026-12-19T13:33:48.869866+00:00",
+        "size_bytes": 114188
       }
     ],
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/comisiones-servicio-publico-empleo.html": [
@@ -11035,6 +11067,14 @@
         "object": "objects/bee50b8f7f050433f5e766356dc9dc467cfea7024b5c675d06b014cc0edaaeb5.gz",
         "captured_at": "2026-12-16T18:21:50.466900+00:00",
         "size_bytes": 38858
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/comisiones-servicio-publico-empleo.html",
+        "role": "commission.page",
+        "sha256": "40386d31a367491125d94cab42400d4e48becece79080fb727c358525a8d56d0",
+        "object": "objects/40386d31a367491125d94cab42400d4e48becece79080fb727c358525a8d56d0.gz",
+        "captured_at": "2026-12-19T13:33:49.550503+00:00",
+        "size_bytes": 38857
       }
     ],
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/comisiones-servicio.html": [
@@ -11309,6 +11349,14 @@
         "object": "objects/8607f862fcddd2d51dad7fd17950e1e4584c62616e584514f57190dce18ffe3d.gz",
         "captured_at": "2026-12-16T18:21:51.012856+00:00",
         "size_bytes": 30424
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/comisiones-servicio.html",
+        "role": "commission.page",
+        "sha256": "e84d3428c699e2c11a173b8b081b1b889ed5682da245a7ab4e0860aae022ee26",
+        "object": "objects/e84d3428c699e2c11a173b8b081b1b889ed5682da245a7ab4e0860aae022ee26.gz",
+        "captured_at": "2026-12-19T13:33:50.112203+00:00",
+        "size_bytes": 30423
       }
     ],
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-agricultura-ganaderia-desarrollo.html": [
@@ -11599,6 +11647,14 @@
         "object": "objects/cc2ce23f933a197a450f67da69320109b7f4624e1bb188af32fb65014c03ec55.gz",
         "captured_at": "2026-12-16T18:21:51.630741+00:00",
         "size_bytes": 57304
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-agricultura-ganaderia-desarrollo.html",
+        "role": "commission.page",
+        "sha256": "e45dde2bdef0a94fb84697b46fb082d0f78688f8dfdb1b6a32f260c52d19aa99",
+        "object": "objects/e45dde2bdef0a94fb84697b46fb082d0f78688f8dfdb1b6a32f260c52d19aa99.gz",
+        "captured_at": "2026-12-19T13:33:50.730212+00:00",
+        "size_bytes": 57303
       }
     ],
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-cultura-turismo-deporte.html": [
@@ -11873,6 +11929,14 @@
         "object": "objects/ac781b7f6d6bffad8c48c8b38517f203d5234d9e85aa4aa106ecbe11d9d9e584.gz",
         "captured_at": "2026-12-16T18:21:52.838152+00:00",
         "size_bytes": 122228
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-cultura-turismo-deporte.html",
+        "role": "commission.page",
+        "sha256": "335fe952b63b5bb7b3497d2804887ec3e95597ce3211d49ac600aa35b6420f55",
+        "object": "objects/335fe952b63b5bb7b3497d2804887ec3e95597ce3211d49ac600aa35b6420f55.gz",
+        "captured_at": "2026-12-19T13:33:51.614782+00:00",
+        "size_bytes": 122227
       }
     ],
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-economia-hacienda.html": [
@@ -12171,6 +12235,14 @@
         "object": "objects/e89ab225dd23b98f2323fa925fc70a52aebf4367a0d9e2800595c21e85be26c4.gz",
         "captured_at": "2026-12-18T14:22:04.424428+00:00",
         "size_bytes": 90135
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-economia-hacienda.html",
+        "role": "commission.page",
+        "sha256": "36618a1c8dbd5478e1508838a3fe498fd981172a9dbfb53bcc509d7a3458d467",
+        "object": "objects/36618a1c8dbd5478e1508838a3fe498fd981172a9dbfb53bcc509d7a3458d467.gz",
+        "captured_at": "2026-12-19T13:33:52.472223+00:00",
+        "size_bytes": 90134
       }
     ],
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-educacion.html": [
@@ -12461,6 +12533,14 @@
         "object": "objects/45c270c9e0f6be5496ca27600b635dbe40a6959267c6b6d9d98d27c55cbe5aad.gz",
         "captured_at": "2026-12-17T19:56:52.197669+00:00",
         "size_bytes": 40662
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-educacion.html",
+        "role": "commission.page",
+        "sha256": "bf4e38a5652511d0ad709ec6f99f368bcb4fbcf1093373e1c8d5eb3eacaca7e2",
+        "object": "objects/bf4e38a5652511d0ad709ec6f99f368bcb4fbcf1093373e1c8d5eb3eacaca7e2.gz",
+        "captured_at": "2026-12-19T13:33:53.130922+00:00",
+        "size_bytes": 40661
       }
     ],
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-familia-igualdad-oportunidades.html": [
@@ -12719,6 +12799,14 @@
         "object": "objects/f2b5a0815fb674a1cf94577fcc4852afb2330c581792d837226fd772dc332dcd.gz",
         "captured_at": "2026-12-16T18:21:54.853964+00:00",
         "size_bytes": 45044
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-familia-igualdad-oportunidades.html",
+        "role": "commission.page",
+        "sha256": "d7c00cead49a12360a20732c781c39f01a223fe4c8cb54410e58b28fc4aaa1fa",
+        "object": "objects/d7c00cead49a12360a20732c781c39f01a223fe4c8cb54410e58b28fc4aaa1fa.gz",
+        "captured_at": "2026-12-19T13:33:53.881369+00:00",
+        "size_bytes": 45043
       }
     ],
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-industria-comercio-empleo.html": [
@@ -12993,6 +13081,14 @@
         "object": "objects/227c83434eee66c94f5d179f4c5d6b289c792a1b564afd5da5aeef0aa9e12c95.gz",
         "captured_at": "2026-12-16T18:21:55.391935+00:00",
         "size_bytes": 29547
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-industria-comercio-empleo.html",
+        "role": "commission.page",
+        "sha256": "67ddeef9371873b657860c8bee3308c6e26435453ee528a7e32cd93ed686f608",
+        "object": "objects/67ddeef9371873b657860c8bee3308c6e26435453ee528a7e32cd93ed686f608.gz",
+        "captured_at": "2026-12-19T13:33:54.706747+00:00",
+        "size_bytes": 29546
       }
     ],
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-medio-ambiente-vivienda.html": [
@@ -13267,6 +13363,14 @@
         "object": "objects/d2428e483e1b2aa7b63e4241476b721cf3055cbfb69c57ea7240f6b9cef15d37.gz",
         "captured_at": "2026-12-18T14:22:06.825413+00:00",
         "size_bytes": 75733
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-medio-ambiente-vivienda.html",
+        "role": "commission.page",
+        "sha256": "1dcb1e9b4f41ffeb2fbe18e11dbd8ba68fca4e8713c93590d005a7b8025c60dc",
+        "object": "objects/1dcb1e9b4f41ffeb2fbe18e11dbd8ba68fca4e8713c93590d005a7b8025c60dc.gz",
+        "captured_at": "2026-12-19T13:33:55.449776+00:00",
+        "size_bytes": 75732
       }
     ],
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-movilidad-transformacion-digital.html": [
@@ -13549,6 +13653,14 @@
         "object": "objects/398761d103a3d0772e34bb9de5cbca994a5c69723ceb09791de240230b287518.gz",
         "captured_at": "2026-12-18T14:22:07.345273+00:00",
         "size_bytes": 58102
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-movilidad-transformacion-digital.html",
+        "role": "commission.page",
+        "sha256": "05cf8b28d56844cc22f7b90ab1a88ed869dcf2ca6136a2448d33b983e2962154",
+        "object": "objects/05cf8b28d56844cc22f7b90ab1a88ed869dcf2ca6136a2448d33b983e2962154.gz",
+        "captured_at": "2026-12-19T13:33:56.325746+00:00",
+        "size_bytes": 58101
       }
     ],
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-presidencia.html": [
@@ -13839,6 +13951,14 @@
         "object": "objects/9ac2f0d5d0ab1808a859949f2d73f325d90e1998e7c9b62143bdbeac2a25f017.gz",
         "captured_at": "2026-12-18T14:22:07.964891+00:00",
         "size_bytes": 52079
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-presidencia.html",
+        "role": "commission.page",
+        "sha256": "7cf4d461eabfd307ca0413e3a439de9e59e9472b0b701b0b37dd6e24b5505b8e",
+        "object": "objects/7cf4d461eabfd307ca0413e3a439de9e59e9472b0b701b0b37dd6e24b5505b8e.gz",
+        "captured_at": "2026-12-19T13:33:57.548462+00:00",
+        "size_bytes": 52078
       }
     ],
     "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-sanidad.html": [
@@ -14113,6 +14233,14 @@
         "object": "objects/ff1c7a0b6b2596bd4d30ec4f0bbf279fcb00310bcc52cf6bb6ab19a795013b7a.gz",
         "captured_at": "2026-12-16T18:21:57.794499+00:00",
         "size_bytes": 29584
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/es/servicios-para-empleado/consejeria-sanidad.html",
+        "role": "commission.page",
+        "sha256": "0197b608afd4a34d39bddb9194ce8cc6086b4dd27ab8dd11c2edea98de478786",
+        "object": "objects/0197b608afd4a34d39bddb9194ce8cc6086b4dd27ab8dd11c2edea98de478786.gz",
+        "captured_at": "2026-12-19T13:33:58.239283+00:00",
+        "size_bytes": 29583
       }
     ],
     "https://empleopublico.jcyl.es/web/jcyl/EmpleoPublico/es/PlantillaSimpleDetalle/1285181891406/Tabla%20Combinada/1285253533815/Tabla?plantillaObligatoria=17PlantillaContenidoTablaCombinada": [
@@ -14873,6 +15001,14 @@
         "object": "objects/37f93e897878c0bb01829a2ec30a0d6b44d0661c0175b62532687277ed917b31.gz",
         "captured_at": "2026-12-18T20:00:54.766658+00:00",
         "size_bytes": 6714
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285220239075/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181897955&portal=JCYL_FuncionPublica%3AEmpleoPublico",
+        "role": "commission.page",
+        "sha256": "695bb2a037ee9f015a8083eec62f7400e794b9061f3a2a097ed07615cc363afa",
+        "object": "objects/695bb2a037ee9f015a8083eec62f7400e794b9061f3a2a097ed07615cc363afa.gz",
+        "captured_at": "2026-12-19T13:34:06.507751+00:00",
+        "size_bytes": 6714
       }
     ],
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285237728970/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285200365845&portal=JCYL_FuncionPublica%3AEmpleoPublico": [
@@ -15434,6 +15570,14 @@
         "sha256": "cbcd283b57b5e5d4a20e9c895516b49f9442b1e55773d117f194c819176a9592",
         "object": "objects/cbcd283b57b5e5d4a20e9c895516b49f9442b1e55773d117f194c819176a9592.gz",
         "captured_at": "2026-12-18T20:00:55.481438+00:00",
+        "size_bytes": 8090
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285237728970/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285200365845&portal=JCYL_FuncionPublica%3AEmpleoPublico",
+        "role": "commission.page",
+        "sha256": "8c4dafc772a92f2dd88d9650fb794c27f8628f39184795c0f38f0bc4eac73056",
+        "object": "objects/8c4dafc772a92f2dd88d9650fb794c27f8628f39184795c0f38f0bc4eac73056.gz",
+        "captured_at": "2026-12-19T13:34:07.211021+00:00",
         "size_bytes": 8090
       }
     ],
@@ -15997,6 +16141,14 @@
         "object": "objects/d441121e0c5d2c0fb1fb43374d91cee6740afd0153fead7c2d1fb0ff6d02f225.gz",
         "captured_at": "2026-12-18T20:00:56.044428+00:00",
         "size_bytes": 4141
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285253533815/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181891406&portal=JCYL_FuncionPublica%3AEmpleoPublico",
+        "role": "commission.page",
+        "sha256": "208a85c9bb89df0ec8cd475d8ec3ae2aabfb7162c95acdcf556ff2183942f49f",
+        "object": "objects/208a85c9bb89df0ec8cd475d8ec3ae2aabfb7162c95acdcf556ff2183942f49f.gz",
+        "captured_at": "2026-12-19T13:34:07.687716+00:00",
+        "size_bytes": 4141
       }
     ],
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285361211737/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181909795&portal=JCYL_FuncionPublica%3AEmpleoPublico": [
@@ -16558,6 +16710,14 @@
         "sha256": "770c4bba6bc7c7c5610e05cc08eca0c78adffd8288954b92d63f3dad5ad361ac",
         "object": "objects/770c4bba6bc7c7c5610e05cc08eca0c78adffd8288954b92d63f3dad5ad361ac.gz",
         "captured_at": "2026-12-18T20:00:56.626655+00:00",
+        "size_bytes": 3483
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285361211737/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181909795&portal=JCYL_FuncionPublica%3AEmpleoPublico",
+        "role": "commission.page",
+        "sha256": "2f385341de7670e531c68628f48d19c0c7d2816f1551f8916e5137f4130b42f2",
+        "object": "objects/2f385341de7670e531c68628f48d19c0c7d2816f1551f8916e5137f4130b42f2.gz",
+        "captured_at": "2026-12-19T13:34:08.190258+00:00",
         "size_bytes": 3483
       }
     ],
@@ -17121,6 +17281,14 @@
         "object": "objects/055f11b1d79a48c4e4b49e3dd2fc3325edf1538bbfe0789817a79f67b623c860.gz",
         "captured_at": "2026-12-18T20:00:57.194230+00:00",
         "size_bytes": 4079
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285361216030/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181909795&portal=JCYL_FuncionPublica%3AEmpleoPublico",
+        "role": "commission.page",
+        "sha256": "94f1ee86acc0b08944167d6f2a0d53d15326b0470dcccdf2002320f04d2c0e5b",
+        "object": "objects/94f1ee86acc0b08944167d6f2a0d53d15326b0470dcccdf2002320f04d2c0e5b.gz",
+        "captured_at": "2026-12-19T13:34:08.711330+00:00",
+        "size_bytes": 4079
       }
     ],
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285361220360/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181909795&portal=JCYL_FuncionPublica%3AEmpleoPublico": [
@@ -17683,6 +17851,14 @@
         "object": "objects/9b1815f5edfab4839750c268a0550b6e6a262524552ac23daadf71c7115f1c21.gz",
         "captured_at": "2026-12-18T20:00:57.787937+00:00",
         "size_bytes": 6105
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285361220360/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181909795&portal=JCYL_FuncionPublica%3AEmpleoPublico",
+        "role": "commission.page",
+        "sha256": "7cd0efdc73b857522f45e9964a7b840333c228bb3f7ea41bc0924c2545f422f0",
+        "object": "objects/7cd0efdc73b857522f45e9964a7b840333c228bb3f7ea41bc0924c2545f422f0.gz",
+        "captured_at": "2026-12-19T13:34:09.219711+00:00",
+        "size_bytes": 6105
       }
     ],
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285375938380/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285200371149&portal=JCYL_FuncionPublica%3AEmpleoPublico": [
@@ -18237,6 +18413,14 @@
         "object": "objects/6c14e3c82365db5c10c6f46d94e916f155838ea5faa18edc5a73f0b238bfed74.gz",
         "captured_at": "2026-12-18T20:00:58.369977+00:00",
         "size_bytes": 4473
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285375938380/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285200371149&portal=JCYL_FuncionPublica%3AEmpleoPublico",
+        "role": "commission.page",
+        "sha256": "2606b2f80ef33609d91b0e8bf9a17574013a87162e98240d9cd7fb98854ddb93",
+        "object": "objects/2606b2f80ef33609d91b0e8bf9a17574013a87162e98240d9cd7fb98854ddb93.gz",
+        "captured_at": "2026-12-19T13:34:09.809866+00:00",
+        "size_bytes": 4472
       }
     ],
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285394238438/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181891406&portal=JCYL_FuncionPublica%3AEmpleoPublico": [
@@ -18791,6 +18975,14 @@
         "object": "objects/9b735faa541ee1ed6be5dafb790f4055083765c0456defbb53a74fddaa770e8b.gz",
         "captured_at": "2026-12-18T20:00:58.952800+00:00",
         "size_bytes": 4184
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285394238438/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181891406&portal=JCYL_FuncionPublica%3AEmpleoPublico",
+        "role": "commission.page",
+        "sha256": "492e99813dcf2904192bb824ade914f73445c9f22314f8f28e9a7add828613ee",
+        "object": "objects/492e99813dcf2904192bb824ade914f73445c9f22314f8f28e9a7add828613ee.gz",
+        "captured_at": "2026-12-19T13:34:10.286075+00:00",
+        "size_bytes": 4183
       }
     ],
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285474722427/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181891406&portal=JCYL_FuncionPublica%3AEmpleoPublico": [
@@ -19344,6 +19536,14 @@
         "sha256": "c23fd192b40db461235e1dcdd71c81a85b15aae319d0cb243fc38f3a2fd975b4",
         "object": "objects/c23fd192b40db461235e1dcdd71c81a85b15aae319d0cb243fc38f3a2fd975b4.gz",
         "captured_at": "2026-12-18T20:00:59.668091+00:00",
+        "size_bytes": 4072
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285474722427/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181891406&portal=JCYL_FuncionPublica%3AEmpleoPublico",
+        "role": "commission.page",
+        "sha256": "a31aa99292f92e8cc06d28b326855c039fddf396099518ebdb1fa89586c2c39e",
+        "object": "objects/a31aa99292f92e8cc06d28b326855c039fddf396099518ebdb1fa89586c2c39e.gz",
+        "captured_at": "2026-12-19T13:34:10.757868+00:00",
         "size_bytes": 4072
       }
     ],
@@ -19899,6 +20099,14 @@
         "object": "objects/8acbb20cc4b641e8ede551a1883ad54e4e17be30e8fc079c4c92da461c352453.gz",
         "captured_at": "2026-12-18T20:01:00.308616+00:00",
         "size_bytes": 4754
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285480287622/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285200371149&portal=JCYL_FuncionPublica%3AEmpleoPublico",
+        "role": "commission.page",
+        "sha256": "279c0b5b978e3db83516b459497b2e1757b58b95a7322c33f67936a095c1549b",
+        "object": "objects/279c0b5b978e3db83516b459497b2e1757b58b95a7322c33f67936a095c1549b.gz",
+        "captured_at": "2026-12-19T13:34:11.319945+00:00",
+        "size_bytes": 4753
       }
     ],
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285480383625/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285200371149&portal=JCYL_FuncionPublica%3AEmpleoPublico": [
@@ -20453,6 +20661,14 @@
         "object": "objects/4d078f3fb424ca6cb7380597e5076b320260fcbae9c80079a51eb78171be7056.gz",
         "captured_at": "2026-12-18T20:01:00.893879+00:00",
         "size_bytes": 3654
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285480383625/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285200371149&portal=JCYL_FuncionPublica%3AEmpleoPublico",
+        "role": "commission.page",
+        "sha256": "a511fed7dadf31aed997c4b3befbbba7e7015c681395ca9eec712d3a89750d68",
+        "object": "objects/a511fed7dadf31aed997c4b3befbbba7e7015c681395ca9eec712d3a89750d68.gz",
+        "captured_at": "2026-12-19T13:34:11.756243+00:00",
+        "size_bytes": 3653
       }
     ],
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285482357360/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285200365845&portal=JCYL_FuncionPublica%3AEmpleoPublico": [
@@ -21007,6 +21223,14 @@
         "object": "objects/749ae8f04630e10614131ff2658dbb910067f9063fde3b0a9884dea3d0dce6b2.gz",
         "captured_at": "2026-12-18T20:01:01.468975+00:00",
         "size_bytes": 3811
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285482357360/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285200365845&portal=JCYL_FuncionPublica%3AEmpleoPublico",
+        "role": "commission.page",
+        "sha256": "2858f39bc7540c1b33cba8b9023a31573abbe9da7006795a8cb30d00a2b00651",
+        "object": "objects/2858f39bc7540c1b33cba8b9023a31573abbe9da7006795a8cb30d00a2b00651.gz",
+        "captured_at": "2026-12-19T13:34:12.230709+00:00",
+        "size_bytes": 3812
       }
     ],
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285513023310/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181909795&portal=JCYL_FuncionPublica%3AEmpleoPublico": [
@@ -21561,6 +21785,14 @@
         "object": "objects/02ab204ae7822099152e2b9d1fe4fc9f598501896c3397290843ab054488d2ea.gz",
         "captured_at": "2026-12-18T20:01:02.056355+00:00",
         "size_bytes": 5536
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285513023310/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181909795&portal=JCYL_FuncionPublica%3AEmpleoPublico",
+        "role": "commission.page",
+        "sha256": "0b90afdad38c1f63d97564b1ddc550b8a6fa5c9dfd49749e29cfaad615e66c6d",
+        "object": "objects/0b90afdad38c1f63d97564b1ddc550b8a6fa5c9dfd49749e29cfaad615e66c6d.gz",
+        "captured_at": "2026-12-19T13:34:12.734386+00:00",
+        "size_bytes": 5538
       }
     ],
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285578643831/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181908487&portal=JCYL_FuncionPublica%3AEmpleoPublico": [
@@ -22115,6 +22347,14 @@
         "object": "objects/0da7a55ceeee43cabe9404a704eefd2d55efa95429062cf89b14cd25776bb4c3.gz",
         "captured_at": "2026-12-18T20:01:02.618004+00:00",
         "size_bytes": 3545
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285578643831/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181908487&portal=JCYL_FuncionPublica%3AEmpleoPublico",
+        "role": "commission.page",
+        "sha256": "fb601b2b48ebbd9c53e23c28cda6cf1d0988d97c13ee5504548dfb59044540c6",
+        "object": "objects/fb601b2b48ebbd9c53e23c28cda6cf1d0988d97c13ee5504548dfb59044540c6.gz",
+        "captured_at": "2026-12-19T13:34:13.301215+00:00",
+        "size_bytes": 3547
       }
     ],
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285607341530/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181891406&portal=JCYL_FuncionPublica%3AEmpleoPublico": [
@@ -22669,6 +22909,14 @@
         "object": "objects/6b11bf48c61dd463fb8980713b0b1b6ea4c8306a2eb556b7aea1cd25c35bef76.gz",
         "captured_at": "2026-12-18T20:01:03.209436+00:00",
         "size_bytes": 4127
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285607341530/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181891406&portal=JCYL_FuncionPublica%3AEmpleoPublico",
+        "role": "commission.page",
+        "sha256": "6d1e5e83334f11ab5ef897b229255fda68dd42adf908c2d85ebaa9c80b12a855",
+        "object": "objects/6d1e5e83334f11ab5ef897b229255fda68dd42adf908c2d85ebaa9c80b12a855.gz",
+        "captured_at": "2026-12-19T13:34:13.792894+00:00",
+        "size_bytes": 4129
       }
     ],
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285607403309/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285200371149&portal=JCYL_FuncionPublica%3AEmpleoPublico": [
@@ -23223,6 +23471,14 @@
         "object": "objects/6bc196b5de1fdd1e4508e7197dbe6df5bf4d2b61dd652bc5f81d52a4eeeb3d23.gz",
         "captured_at": "2026-12-18T20:01:03.785163+00:00",
         "size_bytes": 4108
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285607403309/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285200371149&portal=JCYL_FuncionPublica%3AEmpleoPublico",
+        "role": "commission.page",
+        "sha256": "d4226415602e85dac1fa6bd9722501a755f77acf7ae44b4b3b72b7ab5fae14b0",
+        "object": "objects/d4226415602e85dac1fa6bd9722501a755f77acf7ae44b4b3b72b7ab5fae14b0.gz",
+        "captured_at": "2026-12-19T13:34:14.289292+00:00",
+        "size_bytes": 4110
       }
     ],
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285611061964/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181909795&portal=JCYL_FuncionPublica%3AEmpleoPublico": [
@@ -23777,6 +24033,14 @@
         "object": "objects/ea161da328dddabb765b46ecbcd39d58a97090e9c1d384f2691d87a65e9fe1b3.gz",
         "captured_at": "2026-12-18T20:01:04.396690+00:00",
         "size_bytes": 4528
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285611061964/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181909795&portal=JCYL_FuncionPublica%3AEmpleoPublico",
+        "role": "commission.page",
+        "sha256": "6597b22b2aa904980f3d47a989c4788ada7957c5f382783e4e196af53e8a2765",
+        "object": "objects/6597b22b2aa904980f3d47a989c4788ada7957c5f382783e4e196af53e8a2765.gz",
+        "captured_at": "2026-12-19T13:34:14.780787+00:00",
+        "size_bytes": 4529
       }
     ],
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285616844887/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181897955&portal=JCYL_FuncionPublica%3AEmpleoPublico": [
@@ -24331,6 +24595,14 @@
         "object": "objects/297ba475d2ad9c5353a66b4726ca98447488cd5b1cbb9b61c59b9079e4706c27.gz",
         "captured_at": "2026-12-18T20:01:05.000576+00:00",
         "size_bytes": 4659
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285616844887/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181897955&portal=JCYL_FuncionPublica%3AEmpleoPublico",
+        "role": "commission.page",
+        "sha256": "629dfd661af4cbd80d2b9d103a4f5c9c0b3b03f4da637f693d1baf40baf18a97",
+        "object": "objects/629dfd661af4cbd80d2b9d103a4f5c9c0b3b03f4da637f693d1baf40baf18a97.gz",
+        "captured_at": "2026-12-19T13:34:15.359460+00:00",
+        "size_bytes": 4660
       }
     ],
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285616845877/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181897955&portal=JCYL_FuncionPublica%3AEmpleoPublico": [
@@ -24884,6 +25156,14 @@
         "sha256": "4378d2a2646013cf244607fcd117c1b02c11a5975b04dbe93cfa1721996a89a5",
         "object": "objects/4378d2a2646013cf244607fcd117c1b02c11a5975b04dbe93cfa1721996a89a5.gz",
         "captured_at": "2026-12-18T20:01:05.596257+00:00",
+        "size_bytes": 6681
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285616845877/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181897955&portal=JCYL_FuncionPublica%3AEmpleoPublico",
+        "role": "commission.page",
+        "sha256": "5683c9aa3ad2925407f0668781ad1841ab6d71a84f91a830a9adc41e84947b94",
+        "object": "objects/5683c9aa3ad2925407f0668781ad1841ab6d71a84f91a830a9adc41e84947b94.gz",
+        "captured_at": "2026-12-19T13:34:16.037304+00:00",
         "size_bytes": 6681
       }
     ],
@@ -25439,6 +25719,14 @@
         "object": "objects/ad76bdffa39d02b20312a8feaecb4a3815322711be59fba8e0e1b86ccd017072.gz",
         "captured_at": "2026-12-18T20:01:06.239785+00:00",
         "size_bytes": 7671
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285616857623/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181897955&portal=JCYL_FuncionPublica%3AEmpleoPublico",
+        "role": "commission.page",
+        "sha256": "ab28ddb213c261f60386d463793bc11be91ee1f998a1f1bc7bf3091d353db8d2",
+        "object": "objects/ab28ddb213c261f60386d463793bc11be91ee1f998a1f1bc7bf3091d353db8d2.gz",
+        "captured_at": "2026-12-19T13:34:16.509484+00:00",
+        "size_bytes": 7671
       }
     ],
     "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285623010760/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285200365845&portal=JCYL_FuncionPublica%3AEmpleoPublico": [
@@ -25992,6 +26280,14 @@
         "sha256": "42644b0db00ed09bf4d665ac4029a306fcb526f5755073e248d58b2fc33bb11c",
         "object": "objects/42644b0db00ed09bf4d665ac4029a306fcb526f5755073e248d58b2fc33bb11c.gz",
         "captured_at": "2026-12-18T20:01:06.925609+00:00",
+        "size_bytes": 7882
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285623010760/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285200365845&portal=JCYL_FuncionPublica%3AEmpleoPublico",
+        "role": "commission.page",
+        "sha256": "c744c7c2a9e0b449b47042fa365c4ad1c50b0dd6c143a1853685338814c42b8a",
+        "object": "objects/c744c7c2a9e0b449b47042fa365c4ad1c50b0dd6c143a1853685338814c42b8a.gz",
+        "captured_at": "2026-12-19T13:34:17.116216+00:00",
         "size_bytes": 7882
       }
     ],
@@ -27447,6 +27743,14 @@
         "object": "objects/6025c9b88b30b1d7b439a9597ecec1901b1c3b97d6c0a41c67c2a597823f3f25.gz",
         "captured_at": "2026-12-18T20:02:17.557091+00:00",
         "size_bytes": 15505444
+      },
+      {
+        "url": "https://analisis.datosabiertos.jcyl.es/api/explore/v2.1/catalog/datasets/estadisticas-de-personal/exports/json",
+        "role": "statistics.export",
+        "sha256": "2d7b0a2a06a48ab9638175cf70c1bc128ebbaec5ab896cdda6925f81e55eb77c",
+        "object": "objects/2d7b0a2a06a48ab9638175cf70c1bc128ebbaec5ab896cdda6925f81e55eb77c.gz",
+        "captured_at": "2026-12-19T13:35:17.054058+00:00",
+        "size_bytes": 15505444
       }
     ],
     "https://empleopublico.jcyl.es/web/jcyl/EmpleoPublico/es/PlantillaSimpleDetalle/1285181891406/Tabla%20Combinada/1285253533815/Tabla?plantillaObligatoria=17PlantillaContenidoTablaCombinada#saltar-inicio": [
@@ -28412,6 +28716,14 @@
         "sha256": "eceaec60cb79e56c39cd80ee183929815b3f6189a2807c563d8932612ed4b63e",
         "object": "objects/eceaec60cb79e56c39cd80ee183929815b3f6189a2807c563d8932612ed4b63e.gz",
         "captured_at": "2026-12-18T20:03:17.300574+00:00",
+        "size_bytes": 16881
+      },
+      {
+        "url": "https://bocyl.jcyl.es/",
+        "role": "bocyl.portal",
+        "sha256": "e6f21020daec5bf3067a5071d499dc44bcc741d3158526c174af432c99681148",
+        "object": "objects/e6f21020daec5bf3067a5071d499dc44bcc741d3158526c174af432c99681148.gz",
+        "captured_at": "2026-12-19T13:36:02.028363+00:00",
         "size_bytes": 16881
       }
     ],
@@ -32854,6 +33166,14 @@
         "object": "objects/7c981d46b5a2b73778d481909f6a5445b73260e2bb03ae9110d768743e5a7ebd.gz",
         "captured_at": "2026-12-17T19:58:16.701381+00:00",
         "size_bytes": 44342
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/jcyl/EmpleoPublico/es/Plantilla100Detalle/1277227614255/Convocatoria/1285519739316/Empleo",
+        "role": "selection.page",
+        "sha256": "fc85d7736b2d1e0d7c96678c0aec9b38379f23e32bc549f6b7a7afdd9c83f084",
+        "object": "objects/fc85d7736b2d1e0d7c96678c0aec9b38379f23e32bc549f6b7a7afdd9c83f084.gz",
+        "captured_at": "2026-12-19T13:35:17.681795+00:00",
+        "size_bytes": 44368
       }
     ],
     "https://empleopublico.jcyl.es/web/jcyl/EmpleoPublico/es/Plantilla100Detalle/1277227614255/Convocatoria/1285661523292/Empleo": [
@@ -33191,6 +33511,14 @@
         "sha256": "7e92dd78aa0e8ca32f8c3c9b85290dfb517d471df39eb3904ec5806878ee012f",
         "object": "objects/7e92dd78aa0e8ca32f8c3c9b85290dfb517d471df39eb3904ec5806878ee012f.gz",
         "captured_at": "2026-12-17T19:58:17.319706+00:00",
+        "size_bytes": 36405
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/jcyl/EmpleoPublico/es/Plantilla100Detalle/1277227614255/Convocatoria/1285661523292/Empleo",
+        "role": "selection.page",
+        "sha256": "d8cbdc91cdc95767d44a61571499c4b4dd76668e2c5a562b2f51bbfb4a11567f",
+        "object": "objects/d8cbdc91cdc95767d44a61571499c4b4dd76668e2c5a562b2f51bbfb4a11567f.gz",
+        "captured_at": "2026-12-19T13:35:18.271187+00:00",
         "size_bytes": 36405
       }
     ],
@@ -33530,6 +33858,14 @@
         "object": "objects/c17bec19cb9b69fb7339bacb20a484269232377ac623768aec5db7b17f6ba225.gz",
         "captured_at": "2026-12-17T19:58:17.944780+00:00",
         "size_bytes": 38240
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/jcyl/EmpleoPublico/es/Plantilla100Detalle/1284572429695/Convocatoria/1285664972128/Empleo",
+        "role": "selection.page",
+        "sha256": "7f27cbd6109eb12f2514427635ddf0efc82f9790e2d64ef6f648a8ee3763e120",
+        "object": "objects/7f27cbd6109eb12f2514427635ddf0efc82f9790e2d64ef6f648a8ee3763e120.gz",
+        "captured_at": "2026-12-19T13:35:18.952818+00:00",
+        "size_bytes": 38242
       }
     ],
     "https://empleopublico.jcyl.es/web/jcyl/EmpleoPublico/es/Plantilla100Detalle/1280387500591/Convocatoria/1285689788852/Empleo": [
@@ -33820,6 +34156,14 @@
         "object": "objects/28b018372ad1764f62d116dce67ab99f8a5fbc21ab5e712d621cc87526dd7e31.gz",
         "captured_at": "2026-12-17T19:58:18.589083+00:00",
         "size_bytes": 34831
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/jcyl/EmpleoPublico/es/Plantilla100Detalle/1280387500591/Convocatoria/1285689788852/Empleo",
+        "role": "selection.page",
+        "sha256": "fc0c469887102839d7abfe1c079dcc28bbb265e94ff93f00f8c8a7f9ad2033d9",
+        "object": "objects/fc0c469887102839d7abfe1c079dcc28bbb265e94ff93f00f8c8a7f9ad2033d9.gz",
+        "captured_at": "2026-12-19T13:35:20.056276+00:00",
+        "size_bytes": 34836
       }
     ],
     "https://empleopublico.jcyl.es/web/jcyl/binarios/301/462/2_24651_anuncio_para_gestor.pdf?blobheader=application%2Fpdf%3Bcharset%3DUTF-8&blobnocache=true": [
@@ -37936,6 +38280,14 @@
         "object": "objects/f28d360270b9c6453719586eabb8d6befae4e38535edaf07dfe6908da74c8cde.gz",
         "captured_at": "2026-12-18T20:02:53.336745+00:00",
         "size_bytes": 3806
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285699103309/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285675553016&portal=JCYL_FuncionPublica%3AEmpleoPublico",
+        "role": "commission.page",
+        "sha256": "77153f201d9e57eb8e58e3c117e3def23378ee209565492e7228532122af8085",
+        "object": "objects/77153f201d9e57eb8e58e3c117e3def23378ee209565492e7228532122af8085.gz",
+        "captured_at": "2026-12-19T13:35:42.482355+00:00",
+        "size_bytes": 3806
       }
     ],
     "https://empleopublico.jcyl.es/web/jcyl/binarios/322/482/adjudicaciones_2026_26_de_noviembre_metadata-1.pdf?blobheader=application%2Fpdf%3Bcharset%3DUTF-8&blobnocache=true": [
@@ -38174,6 +38526,14 @@
         "object": "objects/a338eb67ed9911f7d59e9d8dab0ccbf17dbf95ff5b18bef639f382057d717a70.gz",
         "captured_at": "2026-12-18T20:03:08.541911+00:00",
         "size_bytes": 4020
+      },
+      {
+        "url": "https://empleopublico.jcyl.es/web/jcyl/_/es/Comun17/Contenido/Tabla/SEDescargarTablaCombinada17/1285699200112/_/_/_?asm=jcyl&esDescargaExcel=false&paginaID=1285181908487&portal=JCYL_FuncionPublica%3AEmpleoPublico",
+        "role": "commission.page",
+        "sha256": "efc9324d01edae6a59a715211ae76cfee8dc0283b9fb8bdb86b1dbddc6fa3d2c",
+        "object": "objects/efc9324d01edae6a59a715211ae76cfee8dc0283b9fb8bdb86b1dbddc6fa3d2c.gz",
+        "captured_at": "2026-12-19T13:35:54.998805+00:00",
+        "size_bytes": 4021
       }
     ],
     "https://empleopublico.jcyl.es/web/jcyl/binarios/646/26/acuerdos_adoptados_2026.xlsx?blobheader=application%2Fvnd.openxmlformats-officedocument.spreadsheetml.sheet&blobheadername2=Cache-Control&blobheadername3=Expires&blobheadername4=site&blobheadervalue2=no-store%2Cno-cache%2Cmust-revalidate&blobheadervalue3=0&blobheadervalue4=JCYL_MedioAmbiente&blobnocache=true": [
@@ -43711,6 +44071,17 @@
         "original_bytes_verified": true,
         "captured_at": "2026-12-18T14:24:16.580368+00:00",
         "size_bytes": 979953
+      },
+      {
+        "url": "https://bocyl.jcyl.es/boletines/2026/12/18/pdf/BOCYL-D-18122026-243-5.pdf",
+        "role": "bocyl.notice.pdf",
+        "sha256": "79b92a348b1748e9acd4aef9bbe602db88b48a3b0a0709bd1ea092c1b3e26acf",
+        "text_object": "texts/79b92a348b1748e9acd4aef9bbe602db88b48a3b0a0709bd1ea092c1b3e26acf.txt",
+        "text_sha256": "fd7ea7b3e2729be8290a9c9220a42f4e96e1e42b7649ee9b57743076839fe9f1",
+        "text_size_bytes": 31878,
+        "original_bytes_verified": true,
+        "captured_at": "2026-12-19T13:36:10.394818+00:00",
+        "size_bytes": 979953
       }
     ],
     "https://bocyl.jcyl.es/html/2026/12/18/html/BOCYL-D-18122026-243-6.do": [
@@ -43734,6 +44105,17 @@
         "original_bytes_verified": true,
         "captured_at": "2026-12-18T14:24:17.933016+00:00",
         "size_bytes": 846922
+      },
+      {
+        "url": "https://bocyl.jcyl.es/boletines/2026/12/18/pdf/BOCYL-D-18122026-243-6.pdf",
+        "role": "bocyl.notice.pdf",
+        "sha256": "ac7d68c21d0524b313e568923e0783bddbf2325b1cc4095439d09b872454ac33",
+        "text_object": "texts/ac7d68c21d0524b313e568923e0783bddbf2325b1cc4095439d09b872454ac33.txt",
+        "text_sha256": "69df9e6879b330bbb6d188c2a9be75e9718c50aca7e44cb5183f8d252843b738",
+        "text_size_bytes": 5350,
+        "original_bytes_verified": true,
+        "captured_at": "2026-12-19T13:36:12.255841+00:00",
+        "size_bytes": 846922
       }
     ],
     "https://bocyl.jcyl.es/html/2026/12/18/html/BOCYL-D-18122026-243-7.do": [
@@ -43756,6 +44138,17 @@
         "text_size_bytes": 5274,
         "original_bytes_verified": true,
         "captured_at": "2026-12-18T14:24:19.182969+00:00",
+        "size_bytes": 847138
+      },
+      {
+        "url": "https://bocyl.jcyl.es/boletines/2026/12/18/pdf/BOCYL-D-18122026-243-7.pdf",
+        "role": "bocyl.notice.pdf",
+        "sha256": "845945e4101d57d1a3e288a27a4379d777a0733eef76282e1fc6f74bbe202849",
+        "text_object": "texts/845945e4101d57d1a3e288a27a4379d777a0733eef76282e1fc6f74bbe202849.txt",
+        "text_sha256": "976c4c3ee9369e05426e873675b0bf4719c63b6dfa5057db8bc5c86f76d11fa9",
+        "text_size_bytes": 5274,
+        "original_bytes_verified": true,
+        "captured_at": "2026-12-19T13:36:14.129967+00:00",
         "size_bytes": 847138
       }
     ],
@@ -43847,6 +44240,17 @@
         "text_size_bytes": 3738,
         "original_bytes_verified": true,
         "captured_at": "2026-12-18T14:24:23.460101+00:00",
+        "size_bytes": 793123
+      },
+      {
+        "url": "https://bocyl.jcyl.es/boletines/2026/12/18/pdf/BOCYL-D-18122026-243-10.pdf",
+        "role": "bocyl.notice.pdf",
+        "sha256": "139ab1f25924e9dc3f3b85864f3f5338c195b2e59c6d8a58a73c775a8b6ee8ed",
+        "text_object": "texts/139ab1f25924e9dc3f3b85864f3f5338c195b2e59c6d8a58a73c775a8b6ee8ed.txt",
+        "text_sha256": "29e3c255b0f9a3a0fb768d00568f3ea451276f35cc8bae53c9e83a7a781a0dd3",
+        "text_size_bytes": 3738,
+        "original_bytes_verified": true,
+        "captured_at": "2026-12-19T13:36:19.019213+00:00",
         "size_bytes": 793123
       }
     ],
@@ -44148,7 +44552,7 @@
     },
     "2026-12-18": {
       "capture_complete": true,
-      "checked_at": "2026-12-18T20:03:44.184439+00:00",
+      "checked_at": "2026-12-19T13:36:20.628298+00:00",
       "previous_url": "https://bocyl.jcyl.es/boletin.do?fechaBoletin=17/12/2026"
     }
   },
