@@ -4214,6 +4214,13 @@
       "text_sha256": "f0572871d88930b8013aa9dc1a09b1ed3ab5860a65bdcb04275b5ab23bf08ce9",
       "text_file": "texts/29d16d9cf814f7c4bd71565e2801ce80941be5e6a88cdb387e6ce88a467607f2.txt",
       "text_size_bytes": 2462
+    },
+    {
+      "url": "https://bocyl.jcyl.es/boletines/2026/12/23/pdf/BOCYL-D-23122026-246-1.pdf",
+      "sha256": "5e28855a05c659af14b642ad90bd21babf9e2a985dc94dd1de8e480e4a5a5565",
+      "text_sha256": "fe1f825a683c023ef4b045e489e8ec70ad312fcec24ed966b95938074cbddff4",
+      "text_file": "texts/5e28855a05c659af14b642ad90bd21babf9e2a985dc94dd1de8e480e4a5a5565.txt",
+      "text_size_bytes": 16636
     }
   ]
 }
