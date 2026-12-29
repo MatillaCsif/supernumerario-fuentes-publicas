@@ -4266,6 +4266,13 @@
     },
     {
       "url": "https://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-2.pdf",
+      "sha256": "afb7964164cb9772339206ae58c78c558cb2d22f8c35759b28a375732cf01094",
+      "text_sha256": "ad11dfbc26510b4cf9c5c73ad0bc41a6ef8ff80a905b574380f8e9bd89b25a12",
+      "text_file": "texts/afb7964164cb9772339206ae58c78c558cb2d22f8c35759b28a375732cf01094.txt",
+      "text_size_bytes": 8470
+    },
+    {
+      "url": "https://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-2.pdf",
       "sha256": "cd19e79d7ba255db886a3238e7867e505597501d0eddc3ee60d49277d0ecf2bf",
       "text_sha256": "ad11dfbc26510b4cf9c5c73ad0bc41a6ef8ff80a905b574380f8e9bd89b25a12",
       "text_file": "texts/cd19e79d7ba255db886a3238e7867e505597501d0eddc3ee60d49277d0ecf2bf.txt",
@@ -4279,11 +4286,39 @@
       "text_size_bytes": 9829
     },
     {
+      "url": "https://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-3.pdf",
+      "sha256": "f494baca73a98ba62e4ce3c761b9f3619612cc204b79187642ae2ed2f6435102",
+      "text_sha256": "081030fd50688da19087b0d98bcd3d12c3ac5423c1e86447702c5f4e3e89a4e7",
+      "text_file": "texts/f494baca73a98ba62e4ce3c761b9f3619612cc204b79187642ae2ed2f6435102.txt",
+      "text_size_bytes": 9829
+    },
+    {
       "url": "https://bocyl.jcyl.es/boletines/2026/12/28/pdf/BOCYL-D-28122026-248-4.pdf",
       "sha256": "66a5cc0232359ee603f6280fbe08ee62bdb2a74bc4bbb09f2ea03a599b4b90b6",
       "text_sha256": "b77cbb0d2edca4a9bb5864ae5b38b1f8dd1bc62e2d414ae0c0aaad33ff7eaa21",
       "text_file": "texts/66a5cc0232359ee603f6280fbe08ee62bdb2a74bc4bbb09f2ea03a599b4b90b6.txt",
       "text_size_bytes": 20043
+    },
+    {
+      "url": "https://bocyl.jcyl.es/boletines/2026/12/29/pdf/BOCYL-D-29122026-249-12.pdf",
+      "sha256": "532745448fba1a41c8f0322024f726058b5480d0c15aefe2cd1fa75bd9d2255c",
+      "text_sha256": "b1debd64c071039fe0a214c5b76e3a5bdd826b4850f0e0a4249f2c20e46dd45a",
+      "text_file": "texts/532745448fba1a41c8f0322024f726058b5480d0c15aefe2cd1fa75bd9d2255c.txt",
+      "text_size_bytes": 42092
+    },
+    {
+      "url": "https://bocyl.jcyl.es/boletines/2026/12/29/pdf/BOCYL-D-29122026-249-13.pdf",
+      "sha256": "a2b82579a4b1f167100cdb11db4f5e6048a5b04ca3e168bdc91bb37df3ef9e61",
+      "text_sha256": "e55801a984f8e49f179010308280a6491996ec5a9055fe543101a0ff4ca2f5a3",
+      "text_file": "texts/a2b82579a4b1f167100cdb11db4f5e6048a5b04ca3e168bdc91bb37df3ef9e61.txt",
+      "text_size_bytes": 14757
+    },
+    {
+      "url": "https://bocyl.jcyl.es/boletines/2026/12/29/pdf/BOCYL-D-29122026-249-15.pdf",
+      "sha256": "8d7d14268a5b7fd0d660f89b4379778d607dde609d9aee35763567f1c484fdd1",
+      "text_sha256": "16540ac6e343a387db39eafb1c788d0a9fa080c230ae17119186ae10d3f36185",
+      "text_file": "texts/8d7d14268a5b7fd0d660f89b4379778d607dde609d9aee35763567f1c484fdd1.txt",
+      "text_size_bytes": 5481
     }
   ]
 }
